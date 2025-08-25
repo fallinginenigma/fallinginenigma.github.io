@@ -548,12 +548,6 @@ img { border-radius: 50%; }
 
 .nav-menu { list-style: none; display: flex; gap: 14px; margin: 0; padding: 0; }
 
-.nav-link { text-decoration: none; padding: 6px 8px; border-radius: 6px; }
-
-.nav-link:hover, .nav-link:focus { background-color: var(--card-background); outline: none; }
-
-.nav-link.active { background-color: var(--link-color); color: #fff; }
-
 @media (max-width: 768px) { .nav-menu { display: none; flex-direction: column; gap: 8px; margin-top: 8px; }
   .nav-menu.open { display: flex; } }
 /* Section dividers and whitespace */
@@ -590,3 +584,9 @@ img { border-radius: 50%; }
 .site-footer .footer { text-align: center; }
 
 .site-footer .footer span { white-space: nowrap; }
+
+.site-nav .nav-link { text-decoration: none; padding: 6px 8px; border-radius: 6px; }
+
+.site-nav .nav-link:hover, .site-nav .nav-link:focus { background-color: var(--card-background); outline: none; }
+
+.site-nav .nav-link.active { background-color: var(--link-color); color: #fff; }

@@ -59,20 +59,7 @@
   margin: 0;
   padding: 0;
 }
-.nav-link {
-  text-decoration: none;
-  padding: 6px 8px;
-  border-radius: 6px;
-}
-.nav-link:hover,
-.nav-link:focus {
-  background-color: var(--card-background);
-  outline: none;
-}
-.nav-link.active {
-  background-color: var(--link-color);
-  color: #fff;
-}
+
 @media (max-width: 768px) {
   .nav-menu {
     display: none;
@@ -176,4 +163,19 @@
 
 .site-footer .footer span {
   white-space: nowrap;
+}
+
+.site-nav .nav-link {
+  text-decoration: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+.site-nav .nav-link:hover,
+.site-nav .nav-link:focus {
+  background-color: var(--card-background);
+  outline: none;
+}
+.site-nav .nav-link.active {
+  background-color: var(--link-color);
+  color: #fff;
 }
