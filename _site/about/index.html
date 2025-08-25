@@ -22,7 +22,7 @@
 
     <!-- DYNAMIC PAGE ATTRIBUTES -->
     <!--Look into this Karthik, this is important-->
-    <title>More about Karthik</title>
+    <title></title>
 
     <!--Bootstrap-css-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -48,9 +48,9 @@
     
 
     <!-- Begin Jekyll SEO tag v2.8.0 -->
-<title>More about Karthik | Karthik Perla</title>
+<title>Karthik Perla | ramble</title>
 <meta name="generator" content="Jekyll v3.9.5" />
-<meta property="og:title" content="More about Karthik" />
+<meta property="og:title" content="Karthik Perla" />
 <meta name="author" content="Karthik Perla" />
 <meta property="og:locale" content="en_US" />
 <meta name="description" content="ramble" />
@@ -60,9 +60,9 @@
 <meta property="og:site_name" content="Karthik Perla" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" />
-<meta property="twitter:title" content="More about Karthik" />
+<meta property="twitter:title" content="Karthik Perla" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","author":{"@type":"Person","name":"Karthik Perla"},"description":"ramble","headline":"More about Karthik","name":"Karthik Perla","url":"http://0.0.0.0:4000/about/"}</script>
+{"@context":"https://schema.org","@type":"WebSite","author":{"@type":"Person","name":"Karthik Perla"},"description":"ramble","headline":"Karthik Perla","name":"Karthik Perla","url":"http://0.0.0.0:4000/about/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -113,7 +113,7 @@
     
 
     
-        <script type="text/javascript" src="http://livejs.com/live.js"></script>
+        <script type="text/javascript" src="https://livejs.com/live.js"></script>
     
 
     
@@ -131,11 +131,34 @@
 <section class="post">
 
     <header class="post-header">
-        <h1 class="post-title">More about Karthik</h1>
+        <h1 class="post-title"></h1>
     </header>
 
     <article class="post-content">
-        <h1 class="post-title"></h1>
+        <h1 class="post-title" id="about-title">More about <span id="karthik-underline">Karthik</span></h1>
+
+<script type="module">
+import { annotate } from 'https://unpkg.com/rough-notation?module';
+
+document.addEventListener('DOMContentLoaded', function() {
+  setTimeout(function() {
+    const karthikEl = document.querySelector('#karthik-underline');
+    if (karthikEl) {
+      try {
+        const karthikAnnotation = annotate(karthikEl, { 
+          type: 'underline', 
+          color: '#ffd54f', 
+          animationDuration: 1000 
+        });
+        karthikAnnotation.show();
+        console.log('Karthik annotation applied in about page');
+      } catch (e) {
+        console.error('Error applying karthik annotation:', e);
+      }
+    }
+  }, 1000);
+});
+</script>
 
 <!--
 <h2>
@@ -187,22 +210,21 @@ document.addEventListener('DOMContentLoaded', function() {
       new roughViz.Pie({
         element: '#vis0', // Container element
         data: {
-          labels: ['Sleep', 'Work (Logistics, GPS, Dispatch)', 'Eat', 'Read', 'Play Guitar / Code / Build', 'Games / Relax'],
-          values: [8, 9, 2, 1.5, 2, 1.5]
+          labels: ['Sleep', 'Work', 'Eat', 'Read', 'Watch Shows'],
+          values: [8, 9, 2, 1.5, 3.5]
         },
-        title: 'A Typical Day in My Life (Hours)',
+        title: 'A Typical Day in My Life',
         titleFontSize: '1.2rem',
-        colors: ['#fbbf24', '#f472b6', '#60a5fa', '#34d399', '#f87171', '#a78bfa'],
+        colors: ['#fbbf24', '#f472b6', '#60a5fa', '#34d399', '#a78bfa'],
         roughness: 2,
         strokeWidth: 1,
         fillWeight: 0.5,
         highlight: 'coral',
         interactive: true,
-        legend: true,
-        legendPosition: 'right',
+        legend: false,
         width: 550,
         height: 350,
-        margin: {top: 50, right: 150, bottom: 50, left: 50}
+        margin: {top: 50, right: 50, bottom: 50, left: 50}
       });
     
       console.log('✅ RoughViz pie chart created successfully');
@@ -219,8 +241,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <div style="padding: 0.5rem; background: #f472b6; border-radius: 4px; color: white; font-weight: bold;">💼 Work: 9h (38%)</div>
             <div style="padding: 0.5rem; background: #60a5fa; border-radius: 4px; color: white; font-weight: bold;">🍽️ Eat: 2h (8%)</div>
             <div style="padding: 0.5rem; background: #34d399; border-radius: 4px; color: white; font-weight: bold;">📚 Read: 1.5h (6%)</div>
-            <div style="padding: 0.5rem; background: #f87171; border-radius: 4px; color: white; font-weight: bold;">🎸 Code/Guitar: 2h (8%)</div>
-            <div style="padding: 0.5rem; background: #a78bfa; border-radius: 4px; color: white; font-weight: bold;">🎮 Games: 1.5h (6%)</div>
+            <div style="padding: 0.5rem; background: #a78bfa; border-radius: 4px; color: white; font-weight: bold;">📺 Watch: 3.5h (15%)</div>
           </div>
           <p style="color: #666; font-style: italic; margin-top: 1rem;">Interactive chart failed to load - showing static version</p>
         </div>

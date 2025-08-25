@@ -1,9 +1,32 @@
 ---
 layout: page
-title: More about Karthik
+title:
 permalink: /about/
 ---
-<h1 class="post-title"></h1>
+<h1 class="post-title" id="about-title">More about <span id="karthik-underline">Karthik</span></h1>
+
+<script type="module">
+import { annotate } from 'https://unpkg.com/rough-notation?module';
+
+document.addEventListener('DOMContentLoaded', function() {
+  setTimeout(function() {
+    const karthikEl = document.querySelector('#karthik-underline');
+    if (karthikEl) {
+      try {
+        const karthikAnnotation = annotate(karthikEl, { 
+          type: 'underline', 
+          color: '#ffd54f', 
+          animationDuration: 1000 
+        });
+        karthikAnnotation.show();
+        console.log('Karthik annotation applied in about page');
+      } catch (e) {
+        console.error('Error applying karthik annotation:', e);
+      }
+    }
+  }, 1000);
+});
+</script>
 
 <!--
 <h2>
@@ -53,22 +76,21 @@ document.addEventListener('DOMContentLoaded', function() {
       new roughViz.Pie({
         element: '#vis0', // Container element
         data: {
-          labels: ['Sleep', 'Work (Logistics, GPS, Dispatch)', 'Eat', 'Read', 'Play Guitar / Code / Build', 'Games / Relax'],
-          values: [8, 9, 2, 1.5, 2, 1.5]
+          labels: ['Sleep', 'Work', 'Eat', 'Read', 'Watch Shows'],
+          values: [8, 9, 2, 1.5, 3.5]
         },
-        title: 'A Typical Day in My Life (Hours)',
+        title: 'A Typical Day in My Life',
         titleFontSize: '1.2rem',
-        colors: ['#fbbf24', '#f472b6', '#60a5fa', '#34d399', '#f87171', '#a78bfa'],
+        colors: ['#fbbf24', '#f472b6', '#60a5fa', '#34d399', '#a78bfa'],
         roughness: 2,
         strokeWidth: 1,
         fillWeight: 0.5,
         highlight: 'coral',
         interactive: true,
-        legend: true,
-        legendPosition: 'right',
+        legend: false,
         width: 550,
         height: 350,
-        margin: {top: 50, right: 150, bottom: 50, left: 50}
+        margin: {top: 50, right: 50, bottom: 50, left: 50}
       });
     
       console.log('✅ RoughViz pie chart created successfully');
@@ -85,8 +107,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <div style="padding: 0.5rem; background: #f472b6; border-radius: 4px; color: white; font-weight: bold;">💼 Work: 9h (38%)</div>
             <div style="padding: 0.5rem; background: #60a5fa; border-radius: 4px; color: white; font-weight: bold;">🍽️ Eat: 2h (8%)</div>
             <div style="padding: 0.5rem; background: #34d399; border-radius: 4px; color: white; font-weight: bold;">📚 Read: 1.5h (6%)</div>
-            <div style="padding: 0.5rem; background: #f87171; border-radius: 4px; color: white; font-weight: bold;">🎸 Code/Guitar: 2h (8%)</div>
-            <div style="padding: 0.5rem; background: #a78bfa; border-radius: 4px; color: white; font-weight: bold;">🎮 Games: 1.5h (6%)</div>
+            <div style="padding: 0.5rem; background: #a78bfa; border-radius: 4px; color: white; font-weight: bold;">📺 Watch: 3.5h (15%)</div>
           </div>
           <p style="color: #666; font-style: italic; margin-top: 1rem;">Interactive chart failed to load - showing static version</p>
         </div>

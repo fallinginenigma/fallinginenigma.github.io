@@ -6,12 +6,12 @@ title: Karthik Perla
 <header class="top_bar">
     <span class="top_inner">
         <div class="logo">
-            <span class="logo__text">karthik perla</span>
+            <span class="logo__text" id="header-logo">karthik perla</span>
         </div>
     </span>
 </header>
 
-<section class="post">
+<section class="post" id="main-content">
 
     <article class="post-content">
 
@@ -50,11 +50,11 @@ document.addEventListener('DOMContentLoaded', function() {
       const annotations = [];
       
       // Logo annotation
-      const logoEl = document.querySelector('.logo__text');
+      const logoEl = document.querySelector('#header-logo');
       if (logoEl) {
         try {
           const logoAnnotation = annotate(logoEl, { 
-            type: 'highlight', 
+            type: 'underline', 
             color: '#ffe066', 
             animationDuration: 1200 
           });
@@ -70,7 +70,7 @@ document.addEventListener('DOMContentLoaded', function() {
       if (nameEl) {
         try {
           const nameAnnotation = annotate(nameEl, { 
-            type: 'highlight', 
+            type: 'underline', 
             color: '#ffd54f', 
             animationDuration: 1000 
           });

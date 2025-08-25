@@ -5,8 +5,6 @@ categories: [meta]
 tags: [meta]
 canonical_url: https://fallinginenigma.github.io/notes-build-blog/
 ---
-
-
 I had a rough idea on how the site should look like. I wanted it to have a light and minimal theme like [Castel&#39;s Blog](castel.dev), after some searching I found Solarised theme [here](https://gist.github.com/nicolashery/5765395). The site was built using Jekyll and [Henry](https://github.com/kaushikgopal/henry-jekyll). Found this theme on reddit and his ideology and the implementation of features such as side notes and [Tufte CSS](https://edwardtufte.github.io/tufte-css/). I used GitHub Pages to host and Jekyll as the Static Site Generator to build `Move 37`. With little proficiency in CSS, Javascript, Ruby, and HTML, I use the help of some kind friends, reddit, lot of documentation on Github Pages, and Cursor. I started using Cursor in 2025, using AI to build features and correct the layouts.
 
 I want to thank my friends: Satvik Ambati and Vivek Amirisetty for helping me figure many things and being patient when I was learning and fixing things over midnight Discord calls.
@@ -94,7 +92,7 @@ git push origin main
 
 Adding the html tag **kbd** as:
 
-`<kbd>Alt</kbd>` + `<kbd>`F2`</kbd>`
+`<kbd>Alt</kbd>` + `<kbd>`F2 `</kbd>`
 
 ### Post Naming Format
 
@@ -116,13 +114,13 @@ This is everything that I plan on setting up on the site:
 
 - [ ] Add posts on Pokemon Emerald
 - [ ] how to build a Lily 58
-- [ ] https://github.com/jwilber/roughViz
+- [ ] Adding [Rough Notation](https://roughnotation.com/)
+  - [ ] Adding [Rough Visualisation](https://github.com/jwilber/roughViz)
 - [ ] Bi-directional links to the blog: https://github.com/maximevaillancourt/digital-garden-jekyll-template/tree/master/_plugins
 - [ ] Automatic site map being generated and represented as a tree map - every time a new post is created. - Either on the website or on github: https://github.com/maximevaillancourt/digital-garden-jekyll-template/tree/master/_plugins
 - [ ] Crosscheck the readability of the site using this: https://learnui.design/tools/typography-tutorial.html
 - [ ] Can we insert an interactive graph in a markdown webpage?
-
-- D3 is the answer to that.
+  - [ ] D3 is the answer to that.
 
 ### Future Plans
 
