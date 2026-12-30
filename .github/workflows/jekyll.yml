@@ -33,7 +33,9 @@ concurrency:
 jobs:
   # Build job
   build:
-    runs-on: ubuntu-latest
+    # Pinned: on ubuntu-latest (now 26.04) the github-pages gem's commonmarker 0.23
+    # native extension fails to compile, so bundle install fails.
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
