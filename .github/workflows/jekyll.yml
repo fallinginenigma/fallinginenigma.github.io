@@ -11,6 +11,10 @@ on:
   push:
     branches: ["main"]
 
+  # Test-builds pull requests (drafts included) without deploying them
+  pull_request:
+    branches: ["main"]
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -23,7 +27,7 @@ permissions:
 # Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
 # However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
-  group: "pages"
+  group: ${{ github.event_name == 'pull_request' && format('pr-build-{0}', github.ref) || 'pages' }}
   cancel-in-progress: false
 
 jobs:
@@ -51,15 +55,18 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Build with Jekyll
         # Outputs to the './_site' directory by default
-        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+        # Pull requests also build _drafts, so a draft article is checked before it is published
+        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}" ${{ github.event_name == 'pull_request' && '--drafts' || '' }}
         env:
           JEKYLL_ENV: production
       - name: Upload artifact
+        if: github.event_name != 'pull_request'
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v3
 
   # Deployment job
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
