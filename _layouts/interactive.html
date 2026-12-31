@@ -1,0 +1,18 @@
+---
+layout: post
+---
+{% comment %}
+Layout for interactive, Pudding-style articles.
+Use `layout: interactive` in a post's front matter. It loads D3, Scrollama,
+KaTeX and the Move 37 helpers, so the post only needs its own chart script.
+Add more libraries with `dependencies:` (for example `- plot`).
+See _drafts/price-elasticity-explorable.md for a worked example.
+{% endcomment %}
+{% include dependency.html name="d3" %}
+{% include dependency.html name="scrollama" %}
+{% include dependency.html name="katex" %}
+{% include dependency.html name="interactive" %}
+
+<div class="ix-article">
+{{ content }}
+</div>

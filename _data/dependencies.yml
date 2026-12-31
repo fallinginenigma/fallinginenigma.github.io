@@ -15,3 +15,31 @@
 
 - name: rough-notation
   element: <script type="module" src="https://unpkg.com/rough-notation?module"></script>
+
+# --- Interactive articles (scrollytelling and explorable charts) ---
+# Load per post with `dependencies:` in front matter, or use `layout: interactive`,
+# which loads d3, scrollama, katex and interactive for you.
+
+- name: d3
+  element: <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+
+- name: plot
+  # Observable Plot (needs d3 loaded first)
+  element: <script src="https://cdn.jsdelivr.net/npm/@observablehq/plot@0.6.16/dist/plot.umd.min.js"></script>
+
+- name: scrollama
+  element: <script src="https://cdn.jsdelivr.net/npm/scrollama@3.2.0/build/scrollama.min.js"></script>
+
+- name: katex
+  # Renders kramdown's $$ maths (kramdown outputs \( \) and \[ \]) with KaTeX
+  element: |
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+      onload="renderMathInElement(document.body, {delimiters: [{left: '\\[', right: '\\]', display: true}, {left: '\\(', right: '\\)', display: false}, {left: '$$', right: '$$', display: true}], throwOnError: false});"></script>
+
+- name: interactive
+  # Move 37's own helpers: scrollytelling wiring, slider readouts, theme-aware colours
+  element: |
+    <link rel="stylesheet" href="/assets/css/interactive.css">
+    <script src="/assets/js/interactive.js"></script>
