@@ -1,0 +1,74 @@
+/* Styles for "Who really pays the tax?" Only loaded on that post. */
+
+.wpt-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  font-size: 0.8em;
+}
+
+.wpt-buttons .wpt-buttons__label {
+  color: var(--ix-muted);
+  margin-right: 0.25rem;
+}
+
+.wpt-buttons button {
+  font: inherit;
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--ix-grid);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.wpt-buttons button:hover,
+.wpt-buttons button:focus-visible { border-color: var(--ix-accent); }
+
+.wpt-buttons button[aria-pressed="true"] {
+  background: var(--ix-accent);
+  border-color: var(--ix-accent);
+  color: #fff;
+}
+
+.wpt-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .wpt-pair { grid-template-columns: 1fr; }
+}
+
+/* Chart marks */
+.wpt-demand { fill: none; stroke: var(--ix-accent); stroke-width: 2.5; }
+.wpt-supply { fill: none; stroke: var(--ix-accent-2); stroke-width: 2.5; }
+.wpt-shifted { stroke-dasharray: 6 4; stroke-width: 2; }
+.wpt-ref { stroke: var(--ix-muted); stroke-dasharray: 3 3; stroke-width: 1; }
+.wpt-buyers { fill: var(--ix-accent); fill-opacity: 0.35; }
+.wpt-sellers { fill: var(--ix-accent-2); fill-opacity: 0.35; }
+.wpt-cs { fill: var(--ix-accent); fill-opacity: 0.12; }
+.wpt-ps { fill: var(--ix-accent-2); fill-opacity: 0.12; }
+.wpt-dwl { fill: var(--ix-muted); fill-opacity: 0.55; stroke: var(--ix-muted); stroke-width: 1; }
+.wpt-wedge { stroke: var(--text-color, #3a343a); stroke-width: 2; }
+.wpt-small { font-size: 11px; fill: var(--ix-muted); }
+.wpt-dot-dwl { fill: var(--ix-muted); }
+.wpt-dot-rev { fill: var(--ix-accent); }
+.wpt-path-dwl { fill: none; stroke: var(--ix-muted); stroke-width: 2; }
+.wpt-path-rev { fill: none; stroke: var(--ix-accent); stroke-width: 2; }
+
+.wpt-flash {
+  display: inline-block;
+  font-weight: bold;
+  color: var(--ix-accent-2);
+  transition: opacity 0.6s ease;
+}
+
+.wpt-legend { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.75em; color: var(--ix-muted); margin-top: 0.5rem; }
+.wpt-key { display: inline-block; width: 0.8em; height: 0.8em; border-radius: 2px; margin-right: 0.3em; vertical-align: -0.1em; }
+.wpt-key--buyers { background: var(--ix-accent); opacity: 0.6; }
+.wpt-key--sellers { background: var(--ix-accent-2); opacity: 0.6; }
+.wpt-key--dwl { background: var(--ix-muted); opacity: 0.7; }

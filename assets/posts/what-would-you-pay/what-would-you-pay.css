@@ -1,0 +1,77 @@
+/* What would you pay? Styles for this post only. Colours come from the ix-* theme variables. */
+.ix-article { --wy-violet: #6a4c93; }
+[data-theme="dark"] .ix-article { --wy-violet: #b794f4; }
+
+.ix-article .wy-small { font-size: 11.5px; }
+.ix-article .wy-tiny { font-size: 10px; fill: var(--ix-muted); }
+.ix-article .wy-strong { font-weight: 600; }
+.ix-article .wy-neg { fill: var(--ix-accent-2); }
+
+/* Van Westendorp curves: green for the cheap side, orange for the expensive side */
+.ix-article .wy-curve { fill: none; stroke-width: 2.5; }
+.ix-article .wy-c-tc { stroke: var(--ix-accent); fill: var(--ix-accent); }
+.ix-article .wy-c-ch { stroke: var(--ix-accent); fill: var(--ix-accent); }
+.ix-article .wy-c-ex { stroke: var(--ix-accent-2); fill: var(--ix-accent-2); }
+.ix-article .wy-c-te { stroke: var(--ix-accent-2); fill: var(--ix-accent-2); }
+.ix-article path.wy-c-ch, .ix-article path.wy-c-ex { stroke-dasharray: 6 4; fill: none; }
+.ix-article path.wy-c-tc, .ix-article path.wy-c-te { fill: none; }
+.ix-article text.wy-lbl { stroke: none; font-weight: 600; }
+.ix-article .wy-range { fill: var(--ix-accent); fill-opacity: 0.08; }
+.ix-article .wy-point { fill: var(--ix-panel); stroke: var(--text-color, #3a343a); stroke-width: 2; }
+.ix-article .wy-drop { stroke: var(--ix-muted); stroke-dasharray: 3 3; }
+.ix-article .wy-price { stroke: var(--text-color, #3a343a); stroke-width: 1.5; cursor: ew-resize; }
+.ix-article .wy-handle { fill: var(--ix-panel); stroke: var(--text-color, #3a343a); stroke-width: 1.5; cursor: ew-resize; }
+.ix-article .wy-dot { stroke: var(--ix-panel); stroke-width: 1.5; }
+.ix-article .wy-dot-m { fill: var(--text-color, #3a343a); stroke: var(--ix-panel); stroke-width: 1.5; }
+.ix-article .wy-margin { fill: none; stroke: var(--wy-violet); stroke-width: 2.5; }
+.ix-article .wy-margin-area { fill: var(--wy-violet); fill-opacity: 0.14; }
+.ix-article .wy-base { stroke: var(--ix-grid); }
+.ix-article .wy-star { fill: #f2b705; stroke: var(--text-color, #3a343a); stroke-width: 1; }
+
+/* Versioning game */
+.ix-article .wy-cell { fill: var(--ix-accent); }
+.ix-article .wy-cell-pick { fill: none; stroke: none; stroke-width: 3; }
+.ix-article .wy-cell-pick.is-picked { stroke: var(--text-color, #3a343a); }
+.ix-article .wy-seg-0 { fill: var(--ix-accent); }
+.ix-article .wy-seg-1 { fill: var(--ix-accent-2); }
+.ix-article .wy-seg-2 { fill: var(--wy-violet); }
+.ix-article .wy-seg-0-text { fill: var(--ix-accent); font-weight: 600; }
+.ix-article .wy-seg-1-text { fill: var(--ix-accent-2); font-weight: 600; }
+.ix-article .wy-seg-2-text { fill: var(--wy-violet); font-weight: 600; }
+.ix-article .wy-cell-pick.is-picked.wy-seg-0-stroke { stroke: var(--ix-accent); }
+.ix-article .wy-cell-pick.is-picked.wy-seg-1-stroke { stroke: var(--ix-accent-2); }
+.ix-article .wy-cell-pick.is-picked.wy-seg-2-stroke { stroke: var(--wy-violet); }
+.ix-article .wy-aisle { fill: none; stroke: var(--ix-grid); stroke-dasharray: 4 3; }
+.ix-article .wy-chip-text { fill: #fff; font-size: 11.5px; font-weight: 600; pointer-events: none; }
+.ix-article .wy-track { fill: var(--ix-grid); fill-opacity: 0.45; }
+.ix-article .wy-bar-profit { fill: var(--wy-violet); }
+.ix-article .wy-bar-cs { fill: var(--ix-accent); }
+.ix-article .wy-best-tick { stroke: var(--text-color, #3a343a); stroke-width: 2; stroke-dasharray: 3 2; }
+
+/* Decoy */
+.ix-article .wy-zone { fill-opacity: 0.10; }
+.ix-article .wy-zone-b { fill: var(--wy-violet); }
+.ix-article .wy-zone-a { fill: var(--ix-accent); }
+.ix-article .wy-plan { stroke: var(--ix-panel); stroke-width: 2; }
+.ix-article .wy-plan-a { fill: var(--ix-accent); }
+.ix-article .wy-plan-b { fill: var(--wy-violet); }
+.ix-article .wy-decoy { fill: var(--ix-panel); stroke: var(--ix-accent-2); stroke-width: 3; stroke-dasharray: 4 2; cursor: grab; }
+.ix-article .wy-decoy-g { cursor: grab; }
+.ix-article .wy-decoy-fill { fill: var(--ix-accent-2); }
+.ix-article .wy-link { stroke: var(--ix-accent-2); stroke-width: 1.5; stroke-dasharray: 2 3; }
+.ix-article .wy-bar-text { fill: #fff; font-size: 11.5px; font-weight: 600; pointer-events: none; }
+
+/* Controls */
+.ix-article .wy-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: flex-end; }
+.ix-article .ix-controls button,
+.ix-article .ix-controls select {
+  font: inherit;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--ix-grid);
+  border-radius: 6px;
+  background: var(--ix-panel);
+  color: inherit;
+  cursor: pointer;
+}
+.ix-article .ix-controls button:hover { border-color: var(--ix-accent); }
+.ix-article .wy-msg { font-size: 0.85em; margin: 0.5rem 0 0; }

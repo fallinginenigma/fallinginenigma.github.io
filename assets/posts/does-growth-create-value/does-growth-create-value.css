@@ -1,0 +1,21 @@
+/* Does growth create value: chart colours (follow the theme through the ix-* variables) */
+.dgv-floor { stroke: var(--ix-accent-2); stroke-width: 1.5; stroke-dasharray: 5 4; fill: none; }
+.dgv-zero { stroke: var(--ix-muted); stroke-width: 1; stroke-opacity: 0.6; }
+.dgv-bar--inv { fill: var(--ix-accent); fill-opacity: 0.85; }
+.dgv-bar--ar { fill: var(--ix-accent); fill-opacity: 0.45; }
+.dgv-bar--ap { fill: var(--ix-accent-2); fill-opacity: 0.7; }
+.dgv-bracket { stroke: var(--text-color, #3a343a); stroke-width: 1.5; fill: none; }
+.dgv-bracket--neg { stroke: var(--ix-accent-2); }
+.dgv-gap { stroke: var(--ix-accent-2); stroke-width: 6; stroke-linecap: round; }
+.dgv-warn { fill: var(--ix-accent-2); font-size: 13px; }
+.dgv-label-strong { fill: var(--text-color, #3a343a); font-size: 13px; font-weight: 600; }
+.ix-controls button { font: inherit; padding: 0.35rem 0.75rem; border: 1px solid var(--ix-grid); border-radius: 6px; background: var(--ix-panel); color: inherit; cursor: pointer; align-self: flex-end; }
+.ix-controls button:hover { border-color: var(--ix-accent); }
+.ix-controls label.dgv-check { flex-direction: row; align-items: center; gap: 0.4rem; min-width: 0; flex: 0 1 auto; }
+.dgv-area--bad { fill: var(--ix-accent-2); fill-opacity: 0.18; }
+.dgv-water { fill: var(--ix-accent); fill-opacity: 0.08; }
+.dgv-waterline { stroke: var(--ix-accent); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.dgv-bar { fill: var(--ix-accent); fill-opacity: 0.85; }
+.dgv-bar--tv { fill: var(--ix-accent-2); fill-opacity: 0.75; }
+.dgv-tor--lo { fill: var(--ix-accent-2); fill-opacity: 0.7; }
+.dgv-tor--hi { fill: var(--ix-accent); fill-opacity: 0.8; }

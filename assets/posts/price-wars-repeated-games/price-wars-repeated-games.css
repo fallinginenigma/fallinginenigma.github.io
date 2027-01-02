@@ -1,0 +1,109 @@
+/* Price wars are a game you play forever: styles for this post's explorables only. */
+
+.ix-article [data-ix^="price-wars-repeated-games"] {
+  --pw-you: var(--ix-accent-2);
+  --pw-rival: var(--ix-accent);
+}
+
+/* Buttons */
+.ix-article .pw-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 0.75rem 0;
+  font-size: 0.85em;
+}
+.ix-article .pw-btn {
+  font: inherit;
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--ix-grid);
+  background: var(--ix-panel);
+  color: var(--text-color, #3a343a);
+  cursor: pointer;
+}
+.ix-article .pw-btn:hover:not([disabled]) { border-color: var(--ix-accent); }
+.ix-article .pw-btn:focus-visible { outline: 2px solid var(--ix-accent); outline-offset: 2px; }
+.ix-article .pw-btn[disabled] { opacity: 0.4; cursor: not-allowed; }
+.ix-article .pw-btn--hold { border-color: var(--ix-accent); font-weight: 600; }
+.ix-article .pw-btn--cut { border-color: var(--ix-accent-2); font-weight: 600; }
+.ix-article .pw-btn--quiet { color: var(--ix-muted); }
+.ix-article .pw-controls select {
+  font: inherit;
+  padding: 0.3rem;
+  margin-top: 0.2rem;
+  background: var(--ix-panel);
+  color: var(--text-color, #3a343a);
+  border: 1px solid var(--ix-grid);
+  border-radius: 4px;
+}
+.ix-article .pw-status {
+  font-size: 0.85em;
+  min-height: 2.6em;
+  margin: 0.5rem 0;
+}
+.ix-article .pw-summary {
+  font-size: 0.85em;
+  padding: 0.6rem 0.8rem;
+  border-left: 3px solid var(--ix-accent);
+  margin: 0.5rem 0;
+}
+.ix-article .pw-summary:empty { display: none; }
+.ix-article .pw-subhead {
+  font-size: 0.85em;
+  font-weight: 600;
+  margin: 1.25rem 0 0.5rem 0;
+}
+
+/* Payoff table */
+.pw-cell rect { fill: var(--ix-panel); stroke: var(--ix-grid); stroke-width: 1.5; cursor: pointer; }
+.pw-cell:hover rect { stroke: var(--ix-muted); }
+.pw-cell:focus { outline: none; }
+.pw-cell:focus-visible rect { stroke: var(--ix-accent); stroke-width: 3; }
+.pw-cell.is-picked rect { fill: var(--ix-accent); fill-opacity: 0.12; }
+.pw-cell.is-nash rect { stroke: var(--ix-accent); stroke-width: 4; }
+.pw-nash-tag { fill: var(--ix-accent); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; }
+.pw-you-text { fill: var(--pw-you); font-size: 17px; font-weight: 600; }
+.pw-rival-text { fill: var(--pw-rival); font-size: 17px; font-weight: 600; }
+.pw-arrow--you { stroke: var(--pw-you); stroke-width: 3; fill: none; }
+.pw-arrow--rival { stroke: var(--pw-rival); stroke-width: 3; fill: none; }
+.pw-head--you { fill: var(--pw-you); }
+.pw-head--rival { fill: var(--pw-rival); }
+
+/* Arena */
+.pw-chip { stroke: var(--ix-panel); stroke-width: 1; }
+.pw-chip--H { fill: var(--ix-accent); }
+.pw-chip--C { fill: var(--ix-accent-2); }
+.pw-chip--empty { fill: none; stroke: var(--ix-grid); stroke-dasharray: 2 2; }
+.pw-misread { fill: none; stroke: var(--text-color, #3a343a); stroke-width: 2; }
+.pw-line--you { fill: none; stroke: var(--pw-you); stroke-width: 2.5; }
+.pw-line--rival { fill: none; stroke: var(--pw-rival); stroke-width: 2.5; }
+.pw-line--ref { fill: none; stroke: var(--ix-muted); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.pw-end { stroke: var(--ix-muted); stroke-dasharray: 3 3; }
+.pw-key--you { fill: var(--pw-you); }
+.pw-key--rival { fill: var(--pw-rival); }
+
+/* Tournament */
+.pw-bar { fill: var(--ix-muted); fill-opacity: 0.45; }
+.pw-bar.is-winner { fill: var(--ix-accent); fill-opacity: 0.9; }
+.pw-bar.is-cut { fill: var(--ix-accent-2); fill-opacity: 0.7; }
+
+/* Entry game tree */
+.pw-edge { stroke: var(--ix-grid); stroke-width: 3; fill: none; transition: stroke 0.4s, stroke-width 0.4s; }
+.pw-edge.is-chosen { stroke: var(--ix-accent); stroke-width: 5; }
+.pw-edge.is-pruned { stroke: var(--ix-muted); stroke-dasharray: 6 5; stroke-opacity: 0.6; }
+.pw-cross { stroke: var(--ix-accent-2); stroke-width: 3; opacity: 0; transition: opacity 0.4s; }
+.pw-cross.is-on { opacity: 1; }
+.pw-node { fill: var(--ix-panel); stroke: var(--text-color, #3a343a); stroke-width: 2; }
+.pw-leaf rect { fill: var(--ix-panel); stroke: var(--ix-grid); stroke-width: 2; transition: stroke 0.4s; }
+.pw-leaf.is-chosen rect { stroke: var(--ix-accent); stroke-width: 4; }
+.pw-leaf.is-threat rect { stroke: var(--ix-accent-2); stroke-width: 4; }
+.pw-leaf.is-compare rect { stroke: var(--ix-muted); stroke-width: 3; }
+.pw-edge-label { fill: var(--ix-muted); font-size: 13px; font-style: italic; }
+.pw-ent-text { fill: var(--pw-you); font-size: 14px; font-weight: 600; }
+.pw-inc-text { fill: var(--pw-rival); font-size: 14px; font-weight: 600; }
+
+/* Judo zone */
+.pw-zone--judo { fill: var(--ix-accent); fill-opacity: 0.45; }
+.pw-zone--fight { fill: var(--ix-accent-2); fill-opacity: 0.25; }
+.pw-zone--loss { fill: var(--ix-muted); fill-opacity: 0.12; }

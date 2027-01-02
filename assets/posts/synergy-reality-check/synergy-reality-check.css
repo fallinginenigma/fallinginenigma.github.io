@@ -1,0 +1,22 @@
+/* The synergy reality check. Colours follow the site theme through the ix-* variables. */
+.src-pos { fill: var(--ix-accent); fill-opacity: 0.85; }
+.src-neg { fill: var(--ix-accent-2); fill-opacity: 0.85; }
+.src-leak { fill: var(--ix-muted); fill-opacity: 0.55; }
+.src-connector { stroke: var(--ix-muted); stroke-dasharray: 3 3; }
+.src-zero { stroke: var(--text-color, #3a343a); stroke-width: 1.5; }
+.src-breakeven { stroke: var(--text-color, #3a343a); stroke-width: 2; stroke-dasharray: 6 4; }
+.src-contour { fill: none; stroke: var(--text-color, #3a343a); stroke-width: 2.5; }
+.src-marker { fill: none; stroke: var(--text-color, #3a343a); stroke-width: 2.5; }
+.src-cell { shape-rendering: crispEdges; }
+.src-cell--pos { fill: var(--ix-accent); }
+.src-cell--neg { fill: var(--ix-accent-2); }
+.src-small { font-size: 12px; }
+.src-title { font-weight: 600; }
+.ix-figure select {
+  font: inherit;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--ix-grid);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+}

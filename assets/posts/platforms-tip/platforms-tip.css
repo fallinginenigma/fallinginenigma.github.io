@@ -1,0 +1,72 @@
+/* Chicken and egg: how platforms tip. Styles for this post's explorables only. */
+
+.ix-article [data-ix^="platforms-tip"] {
+  --pt-a: var(--ix-accent);     /* buyers, riders */
+  --pt-b: var(--ix-accent-2);   /* sellers, drivers */
+}
+
+.ix-article .pt-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 0.75rem 0;
+  font-size: 0.85em;
+}
+.ix-article .pt-btn {
+  font: inherit;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid var(--ix-grid);
+  background: var(--ix-panel);
+  color: var(--text-color, #3a343a);
+  cursor: pointer;
+  text-align: left;
+}
+.ix-article .pt-btn small { display: block; color: var(--ix-muted); font-size: 0.8em; }
+.ix-article .pt-btn:hover:not([disabled]) { border-color: var(--ix-accent); }
+.ix-article .pt-btn:focus-visible { outline: 2px solid var(--ix-accent); outline-offset: 2px; }
+.ix-article .pt-btn[disabled] { opacity: 0.4; cursor: not-allowed; }
+.ix-article .pt-btn--main { border-color: var(--ix-accent); font-weight: 600; }
+.ix-article .pt-controls select {
+  font: inherit;
+  padding: 0.3rem;
+  margin-top: 0.2rem;
+  background: var(--ix-panel);
+  color: var(--text-color, #3a343a);
+  border: 1px solid var(--ix-grid);
+  border-radius: 4px;
+}
+.ix-article .pt-status { font-size: 0.85em; min-height: 1.5em; margin: 0.5rem 0; }
+.ix-article .pt-summary {
+  font-size: 0.85em;
+  padding: 0.6rem 0.8rem;
+  border-left: 3px solid var(--ix-accent);
+  margin: 0.5rem 0;
+}
+.ix-article .pt-summary:empty { display: none; }
+
+/* Network */
+.pt-links { fill: none; stroke: var(--ix-accent); stroke-width: 0.8; }
+.pt-node--a { fill: var(--pt-a); }
+.pt-node--b { fill: var(--pt-b); }
+.pt-line--a { fill: none; stroke: var(--pt-a); stroke-width: 2.5; }
+.pt-line--b { fill: none; stroke: var(--pt-b); stroke-width: 2.5; }
+.pt-line--cost { fill: none; stroke: var(--ix-muted); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.pt-tip { stroke: var(--ix-muted); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.pt-divider { stroke: var(--ix-grid); }
+
+/* Cash meter */
+.pt-cash--neg { fill: var(--ix-accent-2); fill-opacity: 0.35; }
+.pt-cash--pos { fill: var(--ix-accent); fill-opacity: 0.35; }
+.pt-zero { stroke: var(--ix-muted); }
+
+/* Cold start lab */
+.pt-budget-bg { fill: var(--ix-grid); fill-opacity: 0.5; }
+.pt-budget { fill: var(--ix-accent); transition: width 0.4s; }
+.pt-budget.is-low { fill: var(--ix-accent-2); }
+.pt-move { fill: var(--ix-muted); fill-opacity: 0.25; }
+.pt-move--guarantee { fill: var(--pt-b); fill-opacity: 0.8; }
+.pt-move--discount { fill: var(--pt-a); fill-opacity: 0.8; }
+.pt-move--tool { fill: var(--pt-b); fill-opacity: 0.4; }
+.pt-move--expand { fill: var(--text-color, #3a343a); fill-opacity: 0.6; }
+.pt-move.is-key { stroke: var(--text-color, #3a343a); stroke-width: 2; }

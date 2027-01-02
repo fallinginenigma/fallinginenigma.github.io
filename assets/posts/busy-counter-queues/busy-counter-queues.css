@@ -1,0 +1,23 @@
+/* Styles for "Why a 90% busy counter is a disaster". Colours come from the ix-* theme variables. */
+.ix-article .bq-counter { fill: none; stroke: var(--ix-muted); stroke-width: 2; }
+.ix-article .bq-waiting { fill: var(--ix-accent); fill-opacity: 0.75; }
+.ix-article .bq-dashed { stroke-dasharray: 6 4; }
+.ix-article .bq-guide { stroke: var(--ix-muted); stroke-dasharray: 3 3; }
+.ix-article .bq-danger { fill: var(--ix-accent-2); fill-opacity: 0.12; }
+.ix-article .bq-small { font-size: 11px; fill: var(--ix-accent-2); }
+.ix-article .bq-shift { fill: var(--ix-muted); fill-opacity: 0.8; }
+.ix-article .bq-outline { fill: none; stroke: var(--ix-accent-2); stroke-width: 2; }
+.ix-article .bq-hit { fill: transparent; cursor: crosshair; }
+.ix-article .bq-drag { cursor: ew-resize; }
+.ix-article .ix-controls button,
+.ix-article .ix-controls select {
+  align-self: flex-end;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--ix-grid);
+  border-radius: 6px;
+  background: var(--ix-panel);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.ix-article .ix-controls button:hover { border-color: var(--ix-accent); }

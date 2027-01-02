@@ -1,0 +1,46 @@
+/* Beat the naive forecast: styles for this post only. Colours come from the ix-* theme variables. */
+.ix-article .nf-actual { stroke: var(--text-color, #3a343a); stroke-width: 2; transition: stroke-opacity 0.4s ease; }
+.ix-article .nf-actual--faded { stroke-opacity: 0.55; }
+.ix-article .nf-naive { fill: none; stroke: var(--ix-accent-2); stroke-width: 2.5; stroke-dasharray: 6 4; }
+.ix-article .nf-snaive { fill: none; stroke: var(--ix-accent); stroke-width: 2.5; }
+.ix-article .nf-model { fill: none; stroke: #6a4c93; stroke-width: 2.5; }
+[data-theme="dark"] .ix-article .nf-model { stroke: #b794f4; }
+.ix-article .nf-fit { stroke-opacity: 0.4; stroke-width: 1.5; }
+.ix-article .nf-valid-shade { fill: var(--ix-accent); fill-opacity: 0.08; }
+.ix-article .nf-zone { font-size: 12px; fill: var(--ix-muted); }
+.ix-article .nf-small { font-size: 11px; }
+.ix-article .nf-tag { font-size: 13px; font-weight: 600; }
+.ix-article .nf-split line { stroke: var(--text-color, #3a343a); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.ix-article .nf-split .nf-handle { fill: var(--ix-panel); stroke: var(--text-color, #3a343a); stroke-width: 1.5; cursor: ew-resize; }
+.ix-article .nf-split { cursor: ew-resize; }
+.ix-article .nf-pt-train { fill: var(--ix-accent); fill-opacity: 0.85; }
+.ix-article .nf-pt-valid { fill: var(--ix-panel); stroke: var(--ix-accent-2); stroke-width: 2; }
+.ix-article .nf-err-train { fill: none; stroke: var(--ix-accent); stroke-width: 2.5; }
+.ix-article .nf-err-valid { fill: none; stroke: var(--ix-accent-2); stroke-width: 2.5; }
+.ix-article .nf-lbl-train { fill: var(--ix-accent); }
+.ix-article .nf-lbl-valid { fill: var(--ix-accent-2); }
+.ix-article .nf-best { fill: none; stroke: var(--ix-accent-2); stroke-width: 2; stroke-dasharray: 2 2; }
+.ix-article .nf-marker { stroke: var(--ix-muted); stroke-width: 1; stroke-dasharray: 4 3; }
+
+.ix-article .nf-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: flex-end; }
+.ix-article .ix-controls button,
+.ix-article .ix-controls select {
+  font: inherit;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--ix-grid);
+  border-radius: 6px;
+  background: var(--ix-panel);
+  color: inherit;
+  cursor: pointer;
+}
+.ix-article .ix-controls button[aria-pressed="true"] { border-color: var(--ix-accent); color: var(--ix-accent); }
+.ix-article .ix-controls input:disabled { opacity: 0.35; }
+
+.ix-article .nf-score { overflow-x: auto; margin-top: 0.75rem; }
+.ix-article .nf-table { width: 100%; border-collapse: collapse; font-size: 0.75em; font-variant-numeric: tabular-nums; }
+.ix-article .nf-table th, .ix-article .nf-table td { padding: 0.3rem 0.45rem; border-bottom: 1px solid var(--ix-grid); text-align: right; }
+.ix-article .nf-table th[scope="row"], .ix-article .nf-table thead th:first-child { text-align: left; }
+.ix-article .nf-table .nf-empty { text-align: left; color: var(--ix-muted); font-style: italic; }
+.ix-article .nf-badge { display: inline-block; margin-left: 0.35rem; padding: 0 0.4rem; border-radius: 4px; font-size: 0.9em; font-weight: 600; color: #fff; }
+.ix-article .nf-badge--win { background: var(--ix-accent); }
+.ix-article .nf-badge--lose { background: var(--ix-accent-2); }
