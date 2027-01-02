@@ -1,0 +1,25 @@
+/* Who captures the value? Slice colours follow the site theme through the ix-* variables. */
+.wcv-slice { stroke: var(--ix-panel); stroke-width: 1.5; }
+.wcv-slice--customer { fill: var(--ix-accent); fill-opacity: 0.85; }
+.wcv-slice--firm { fill: var(--ix-accent-2); fill-opacity: 0.85; }
+.wcv-slice--supplier { fill: var(--ix-muted); fill-opacity: 0.55; }
+.wcv-slice--lost { fill: var(--ix-muted); fill-opacity: 0.18; stroke-dasharray: 4 3; stroke: var(--ix-muted); }
+.wcv-ghost { fill: none; stroke: var(--ix-muted); stroke-dasharray: 4 3; stroke-width: 1.5; }
+.wcv-tick { stroke: var(--text-color, #3a343a); stroke-width: 1.5; }
+.wcv-small { font-size: 12px; }
+.wcv-title { font-weight: 600; }
+.wcv-inside { fill: #ffffff; font-size: 12px; font-weight: 600; }
+.wcv-mc { stroke: var(--ix-muted); stroke-width: 2; stroke-dasharray: 6 4; }
+.ix-figure button {
+  font: inherit;
+  font-size: 0.85em;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--ix-grid);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.ix-figure button[aria-pressed="true"] { border-color: var(--ix-accent); color: var(--ix-accent); font-weight: 600; }
+.ix-figure button:focus-visible { outline: 2px solid var(--ix-accent); outline-offset: 2px; }
+.wcv-soft { fill-opacity: 0.4; }

@@ -1,0 +1,92 @@
+/* Styles for "Is this customer worth keeping?" Only loaded on that post. */
+
+.cltv-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.25rem 0 0.75rem;
+  font-size: 0.8em;
+}
+
+.cltv-buttons__label { color: var(--ix-muted); margin-right: 0.25rem; }
+
+.cltv-buttons button {
+  font: inherit;
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--ix-grid);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.cltv-buttons button:hover,
+.cltv-buttons button:focus-visible { border-color: var(--ix-accent); }
+
+.cltv-buttons button[aria-pressed="true"] {
+  background: var(--ix-accent);
+  border-color: var(--ix-accent);
+  color: #fff;
+}
+
+.cltv-buttons select { font: inherit; }
+
+/* Two customer cards side by side */
+.cltv-duel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.cltv-card {
+  border: 1px solid var(--ix-grid);
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.cltv-card h4 { margin: 0 0 0.5rem; font-size: 0.9em; }
+.cltv-card--a h4 { color: var(--ix-accent); }
+.cltv-card--b h4 { color: var(--ix-accent-2); }
+.cltv-card .ix-controls { flex-direction: column; gap: 0.5rem; margin-bottom: 0.5rem; }
+.cltv-card .ix-controls label { min-width: 0; }
+.cltv-card .ix-readout { flex-direction: column; gap: 0.15rem; }
+
+@media (max-width: 640px) {
+  .cltv-duel { grid-template-columns: 1fr; }
+}
+
+.cltv-banner {
+  margin: 0.5rem 0;
+  padding: 0.5rem 0.75rem;
+  border-left: 4px solid var(--ix-accent);
+  font-size: 0.85em;
+}
+
+.cltv-stale { color: var(--ix-accent-2); font-weight: bold; }
+
+/* Chart marks */
+.cltv-a { fill: var(--ix-accent); }
+.cltv-b { fill: var(--ix-accent-2); }
+.cltv-bench { fill: var(--ix-muted); fill-opacity: 0.45; }
+.cltv-zero { stroke: var(--text-color, #3a343a); stroke-width: 1; }
+.cltv-small { font-size: 11px; fill: var(--ix-muted); }
+.cltv-quad { stroke: var(--ix-muted); stroke-dasharray: 4 4; stroke-width: 1; }
+.cltv-quad-label { font-size: 13px; font-weight: bold; fill: var(--ix-muted); }
+
+.cltv-dot { stroke: var(--ix-panel); stroke-width: 1.5; }
+.cltv-seg-none { fill: var(--ix-muted); }
+.cltv-seg-friend { fill: var(--ix-accent); }
+.cltv-seg-butterfly { fill: var(--ix-accent-2); }
+.cltv-seg-barnacle { fill: var(--ix-panel); stroke: var(--ix-accent); stroke-width: 2.5; }
+.cltv-seg-stranger { fill: var(--ix-muted); }
+
+.cltv-gain { fill: var(--ix-accent); }
+.cltv-loss { fill: var(--ix-accent-2); }
+.cltv-ghost { fill: none; stroke: var(--ix-muted); stroke-dasharray: 2 2; stroke-width: 1; }
+.cltv-marker { stroke: var(--text-color, #3a343a); stroke-width: 1.5; stroke-dasharray: 5 3; }
+
+.cltv-policy { fill: none; stroke: var(--ix-accent); stroke-width: 1.5; stroke-opacity: 0.5; }
+.cltv-policy--base { stroke: var(--ix-muted); stroke-dasharray: 5 4; stroke-opacity: 1; }
+.cltv-policy--on { stroke: var(--ix-accent-2); stroke-width: 3; stroke-opacity: 1; }

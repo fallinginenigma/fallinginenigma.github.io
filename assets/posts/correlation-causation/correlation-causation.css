@@ -1,0 +1,52 @@
+/* Styles for the correlation-causation post only. */
+.ix-controls button {
+  font: inherit;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--ix-grid);
+  border-radius: 6px;
+  background: var(--ix-panel);
+  color: inherit;
+  cursor: pointer;
+}
+.ix-controls button:hover { border-color: var(--ix-accent); }
+.ix-controls select { font: inherit; margin-top: 0.25rem; }
+
+.cc-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+@media (max-width: 600px) { .cc-cards { grid-template-columns: repeat(3, 1fr); } }
+
+.cc-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.5rem;
+  font: inherit;
+  font-size: 0.75em;
+  text-align: left;
+  border: 1px solid var(--ix-grid);
+  border-radius: 6px;
+  background: var(--ix-panel);
+  color: inherit;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+}
+.cc-card.is-picked { border: 2px solid var(--ix-accent); }
+.cc-card__name { font-weight: 600; }
+.cc-card__last { color: var(--ix-muted); }
+.cc-card.is-revealed .cc-card__hidden { color: var(--ix-accent-2); }
+
+.cc-bar--measured, .cc-bar--E { fill: var(--ix-accent-2); }
+.cc-bar--truth, .cc-bar--S { fill: var(--ix-accent); }
+.cc-bar--I { fill: var(--ix-muted); }
+.cc-zero { stroke: var(--ix-muted); stroke-width: 1; }
+.cc-ref { stroke-width: 2; stroke-dasharray: 5 4; }
+.cc-ref--truth { stroke: var(--ix-accent); }
+.cc-ref--top { stroke: var(--ix-accent-2); }
+.cc-note { fill: var(--ix-muted); font-size: 12px; }
+.cc-peek { fill: var(--ix-panel); stroke: var(--ix-accent); stroke-width: 2; }
+.cc-flag { fill: var(--ix-accent-2); font-size: 13px; font-weight: 600; }
+.cc-title { font-weight: 600; }

@@ -1,0 +1,48 @@
+/* Styles for "The bullwhip". Colours build on the ix-* theme variables; two extra stage colours are set here. */
+.ix-article {
+  --bw-c0: var(--ix-accent);
+  --bw-c1: var(--ix-accent-2);
+  --bw-c2: #3a86ff;
+  --bw-c3: #8338ec;
+}
+[data-theme="dark"] .ix-article {
+  --bw-c2: #6fa8ff;
+  --bw-c3: #b388ff;
+}
+.ix-article .bw-line { fill: none; stroke-width: 2.5; }
+.ix-article .bw-c0 { stroke: var(--bw-c0); }
+.ix-article .bw-c1 { stroke: var(--bw-c1); }
+.ix-article .bw-c2 { stroke: var(--bw-c2); }
+.ix-article .bw-c3 { stroke: var(--bw-c3); }
+.ix-article .bw-thick { stroke-width: 3; }
+.ix-article .bw-thin { stroke-width: 1.25; }
+.ix-article .bw-demand { fill: none; stroke: var(--ix-muted); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.ix-article .bw-base { stroke: var(--ix-grid); }
+.ix-article .bw-small { font-size: 11px; }
+.ix-article .bw-promo { fill: var(--ix-accent-2); fill-opacity: 0.12; }
+.ix-article .bw-mean { stroke: var(--ix-accent-2); stroke-width: 2; stroke-dasharray: 4 3; }
+.ix-article .bw-you { stroke: var(--ix-muted); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.ix-article .bw-fill-0 { fill: var(--bw-c0); fill-opacity: 0.75; }
+.ix-article .bw-fill-1 { fill: var(--bw-c2); fill-opacity: 0.75; }
+.ix-article .bw-fill-2 { fill: var(--bw-c1); fill-opacity: 0.75; }
+.ix-article .ix-controls button,
+.ix-article .ix-controls input[type="number"] {
+  align-self: flex-end;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--ix-grid);
+  border-radius: 6px;
+  background: var(--ix-panel);
+  color: inherit;
+  font: inherit;
+}
+.ix-article .ix-controls button { cursor: pointer; }
+.ix-article .ix-controls button:hover { border-color: var(--ix-accent); }
+.ix-article .ix-controls button:disabled { opacity: 0.5; cursor: default; }
+.ix-article .ix-controls .bw-check { flex-direction: row; align-items: center; gap: 0.4rem; min-width: 0; }
+.ix-article .ix-controls .bw-order { min-width: 140px; flex: 0 1 auto; }
+.ix-article .ix-controls input[type="number"] { width: 6rem; }
+.ix-article .ix-step .bw-key { font-weight: bold; }
+.ix-article .bw-key--0 { color: var(--bw-c0); }
+.ix-article .bw-key--1 { color: var(--bw-c1); }
+.ix-article .bw-key--2 { color: var(--bw-c2); }
+.ix-article .bw-key--3 { color: var(--bw-c3); }

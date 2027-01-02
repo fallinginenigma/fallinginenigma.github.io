@@ -1,0 +1,14 @@
+/* Profit is not cash: chart colours (follow the theme through the ix-* variables) */
+.pnc-floor { stroke: var(--ix-accent-2); stroke-width: 1.5; stroke-dasharray: 5 4; fill: none; }
+.pnc-zero { stroke: var(--ix-muted); stroke-width: 1; stroke-opacity: 0.6; }
+.pnc-bar--inv { fill: var(--ix-accent); fill-opacity: 0.85; }
+.pnc-bar--ar { fill: var(--ix-accent); fill-opacity: 0.45; }
+.pnc-bar--ap { fill: var(--ix-accent-2); fill-opacity: 0.7; }
+.pnc-bracket { stroke: var(--text-color, #3a343a); stroke-width: 1.5; fill: none; }
+.pnc-bracket--neg { stroke: var(--ix-accent-2); }
+.pnc-gap { stroke: var(--ix-accent-2); stroke-width: 6; stroke-linecap: round; }
+.pnc-warn { fill: var(--ix-accent-2); font-size: 13px; }
+.pnc-label-strong { fill: var(--text-color, #3a343a); font-size: 13px; font-weight: 600; }
+.ix-controls button { font: inherit; padding: 0.35rem 0.75rem; border: 1px solid var(--ix-grid); border-radius: 6px; background: var(--ix-panel); color: inherit; cursor: pointer; align-self: flex-end; }
+.ix-controls button:hover { border-color: var(--ix-accent); }
+.ix-controls label.pnc-check { flex-direction: row; align-items: center; gap: 0.4rem; min-width: 0; flex: 0 1 auto; }

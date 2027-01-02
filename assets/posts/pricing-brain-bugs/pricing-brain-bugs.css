@@ -1,0 +1,48 @@
+/* Styles for the pricing-brain-bugs post only. */
+.ix-controls button,
+.bb-quiz button {
+  font: inherit;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--ix-grid);
+  border-radius: 6px;
+  background: var(--ix-panel);
+  color: inherit;
+  cursor: pointer;
+}
+.ix-controls button:hover,
+.bb-quiz button:hover { border-color: var(--ix-accent); }
+.ix-controls button.is-on { border: 2px solid var(--ix-accent); }
+
+.bb-zero { stroke: var(--ix-muted); stroke-width: 1; }
+.bb-note { fill: var(--ix-muted); font-size: 12px; }
+.bb-dot { stroke: var(--ix-panel); stroke-width: 2; }
+.bb-dot--a, .bb-fbar--a { fill: var(--ix-accent-2); }
+.bb-dot--b, .bb-fbar--b { fill: var(--ix-accent); }
+
+.bb-shopper { fill: var(--ix-grid); transition: fill 0.4s ease; }
+.bb-shopper.is-stop { fill: var(--ix-accent); }
+.bb-shopper.is-buy { fill: var(--ix-accent-2); }
+.bb-ttitle, .bb-count { font-weight: 600; }
+
+.bb-plan--flat { fill: var(--ix-accent); }
+.bb-plan--visit { fill: var(--ix-accent-2); }
+.bb-plan--none { fill: var(--ix-grid); }
+
+.bb-quiz {
+  margin: 1.5rem 0 2rem;
+  padding: 1rem;
+  border: 1px solid var(--ix-grid);
+  border-radius: 8px;
+  background: var(--ix-panel);
+  text-align: left;
+  font-size: 0.9em;
+}
+.bb-quiz fieldset { border: 0; margin: 0 0 1rem; padding: 0; }
+.bb-quiz legend { font-weight: 600; margin-bottom: 0.35rem; }
+.bb-quiz label { display: block; margin: 0.2rem 0; cursor: pointer; }
+.bb-quiz input[type="radio"] { accent-color: var(--ix-accent); margin-right: 0.4rem; }
+.bb-quiz__result { font-weight: 600; color: var(--ix-accent); }
+
+@media (prefers-reduced-motion: reduce) {
+  .bb-shopper { transition: none; }
+}
