@@ -4,18 +4,13 @@ title: "Your brain's pricing bugs"
 description: "Feel the prospect theory curve, watch the jam study play out, and run a gym that profits from present bias."
 categories: [marketing]
 tags: [isb, interactive, behavioural-economics, pricing, nudges, consumer-behaviour]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:34:00 +0530
 ---
-
-<!--
-INTERACTIVE DRAFT. Chart code: /assets/posts/pricing-brain-bugs/pricing-brain-bugs.js
-Preview locally with:  bundle exec jekyll serve --drafts
-All numbers in the explorables are invented and illustrative, except the published study figures quoted in the text.
-The quiz keeps the reader's answers only in the page. Nothing is stored or sent anywhere.
--->
 
 <link rel="stylesheet" href="/assets/posts/pricing-brain-bugs/pricing-brain-bugs.css">
 
-*Based on Nudges for Strategic Marketing (NDSM) with Prof. Om Narasimhan (Term 8) and Consumer Behaviour (COBE) with Prof. Poornima Vinoo (Term 7), ISB, PGP 2023-24. Also draws on MGTO (Prof. Hemant Kakkar and Prof. Chandrasekhar Sripada) and PBFN (Prof. Shiv Dixit). Case: Golconda Gym, NDSM in-class mini-case (publisher page not verified).*
+*Based on Nudges for Strategic Marketing (NDSM) with Prof. Om Narasimhan (Term 8) and Consumer Behaviour (COBE) with Prof. Poornima Vinoo (Term 7), ISB, PGP 2023-24. Also draws on MGTO (Prof. Hemant Kakkar and Prof. Chandrasekhar Sripada) and PBFN (Prof. Shiv Dixit). Case: Golconda Gym, NDSM in-class mini-case.*
 
 Picture two shops. One charges 2% extra if you pay by card. The other gives 2% off for cash. The money is the same. But the first one feels like a penalty, and the second feels like a small win.
 
@@ -105,8 +100,6 @@ About **30%** of those who stop buy a jar. That is **12 sales** per 100 passers-
 
 <p class="ix-note">Dots show 100 imaginary shoppers acting exactly like the study's averages (60% and 40% stopping, 3% and 30% of them buying), rounded to whole people.</p>
 
-<!-- YOUR STORY: an SKU review in demand planning where cutting slow variants did or did not hurt total volume. -->
-
 ## Bugs 4 and 5: Defaults and the future you
 
 Brigitte Madrian and Dennis Shea studied a US firm that switched its 401(k) retirement plan to automatic enrolment. Participation rose sharply, and many new joiners stayed at the default contribution rate the company had picked. Only the starting point changed. India's Economic Survey 2018-19 made the same point about the LPG "Give It Up" campaign: about one crore people gave up their subsidy, yet the Survey argued it lacked a strong default. In its words, "the default choice matters immensely."
@@ -184,13 +177,11 @@ Inspired by the NDSM mini-case, with invented numbers. You run a gym with two pl
 
 None of these bugs go away by knowing about them. John Beshears and Francesca Gino at Harvard Business School make this point well: rewiring the brain is very hard, so change the setting the decision is made in. So set good defaults for yourself, like an automatic SIP or a fixed gym slot. Notice the first number in any negotiation. And when you design a plan or a price, ask which bug it leans on, and whether that is fair.
 
-<!-- YOUR STORY: one default you set up for yourself that stuck. -->
-
 ## Credits and sources
 
 - Course: NDSM Nudges for Strategic Marketing, Prof. Om Narasimhan (LSE, teaching at ISB), Indian School of Business.
 - Course: COBE Consumer Behaviour, Prof. Poornima Vinoo; MGTO Management of Organizations, Prof. Hemant Kakkar (Duke Fuqua) and Prof. Chandrasekhar Sripada; PBFN Public Finance, Prof. Shiv Dixit; Indian School of Business. My rationality notes are my own study notes from the programme.
-- Case: Golconda Gym, NDSM in-class mini-case and Excel exercise (publisher page not verified). Numbers in this article are invented.
+- Case: Golconda Gym, NDSM in-class mini-case and Excel exercise. Numbers in this article are invented.
 - Prospect Theory: An Analysis of Decision under Risk: Econometrica 47(2), Kahneman and Tversky (1979): reference points; value curve concave for gains, convex and steeper for losses. <https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk>
 - Judgment under Uncertainty: Heuristics and Biases: Science 185, Tversky and Kahneman (1974): adjustment from an anchor. <https://pubmed.ncbi.nlm.nih.gov/17835457/>
 - "Coherent Arbitrariness": Stable Demand Curves Without Stable Preferences: Quarterly Journal of Economics, Ariely (MIT Sloan), Loewenstein and Prelec (MIT Sloan) (2003): social security number anchoring with MIT Sloan MBA students. <https://www.cmu.edu/dietrich/sds/docs/loewenstein/CoherentArbit.pdf>

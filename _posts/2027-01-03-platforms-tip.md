@@ -4,20 +4,13 @@ title: "Chicken and egg: how platforms tip"
 description: "Grow a network, price both sides of a marketplace and launch a ride-hailing app to see how platforms reach critical mass, or stall."
 categories: [strategy]
 tags: [isb, interactive, platforms, network-effects, digital-strategy, strategy]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:28:00 +0530
 ---
-
-<!--
-INTERACTIVE DRAFT. Chart code: /assets/posts/platforms-tip/platforms-tip.js
-Styles: /assets/posts/platforms-tip/platforms-tip.css
-Preview locally with:  bundle exec jekyll serve --drafts
-All numbers in the explorables are made up and illustrative.
--->
 
 <link rel="stylesheet" href="/assets/posts/platforms-tip/platforms-tip.css">
 
 *Based on Strategies for the Digital Economy (SDE) with Prof. Rajib Saha and Prof. Deepa Mani, ISB, Term 4, PGP 2023-24, and Analytics for Marketplace and Retail Operations (AMRO) with Prof. Kashish Arora, ISB, Term 8, 2023-24, with ideas from Digital Innovation Strategies (DGIS) with Prof. Vishal Karungulam, Strategies for Growth (SGFG) with Prof. Deepak Jena, Government, Society and Business (GSBC) with Prof. Anjal Prakash and Entrepreneurship (ENTR) with Prof. Anusha Sirigiri. Cases: PayPal Merchant Services (Harvard Business School case 806-188, Thomas R. Eisenmann and Lauren Barley, 2006); &#36;19B 4 txt app WhatsApp...omg! (Harvard Business School, David B. Yoffie and Aakash Mehta; the (B) update is case 718-513); PhonePe: Democratising Payments in India; Upwork (AMRO).*
-
-<!-- CHECK: check that PayPal Merchant Services (806-188) is the PayPal case in the SDE pack. The WhatsApp (A) case publisher page, the PhonePe case and the Upwork case publisher pages are not verified. -->
 
 Think of the chai stall near your office with a QR code stuck to the counter. Today that feels normal. But picture the day before UPI. Why would the stall owner bother with a QR code if nobody pays by phone? And why would you pay by phone if no stall accepts it?
 

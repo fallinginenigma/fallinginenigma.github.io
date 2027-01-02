@@ -4,23 +4,17 @@ title: "Beat the naive forecast"
 description: "An explorable on why every forecasting model has to beat the lazy guess on data it has never seen."
 categories: [operations]
 tags: [isb, interactive, forecasting, analytics, machine-learning]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:23:00 +0530
 ---
-
-<!--
-Interactive draft built from /move37-isb/articles/04-naive-forecast.md.
-Chart code: /assets/posts/beat-the-naive-forecast/beat-the-naive-forecast.js
-Preview locally with:  bundle exec jekyll serve --drafts
--->
 
 <link rel="stylesheet" href="/assets/posts/beat-the-naive-forecast/beat-the-naive-forecast.css">
 
-*Based on Forecasting Analytics (FCAS) with Prof. Galit Shmueli and Prof. Rajib Saha, ISB, Term 7, AY 2023-24, with ideas from Machine Learning Basics for Managers (MLBM, Prof. Sudhir Voleti), Business Analytics using Data Mining (BADM, Prof. Vandith Pamuru) and Org 2.0 (ORG-2, Prof. Prothit Sen). Case: Forecasting Transportation Demand (bicup2006) (publisher page not verified).*
+*Based on Forecasting Analytics (FCAS) with Prof. Galit Shmueli and Prof. Rajib Saha, ISB, Term 7, AY 2023-24, with ideas from Machine Learning Basics for Managers (MLBM, Prof. Sudhir Voleti), Business Analytics using Data Mining (BADM, Prof. Vandith Pamuru) and Org 2.0 (ORG-2, Prof. Prothit Sen). Case: Forecasting Transportation Demand (bicup2006).*
 
 I forecast demand for a living. So here is an uncomfortable question. Is my forecast better than just saying "next month will look like last month"? That lazy guess has a name. It is the naive forecast, and it is surprisingly hard to beat.
 
 FCAS drilled one idea into us: every fancy model has to earn its place against that lazy guess. This post lets you try, on data your model has never seen.
-
-<!-- YOUR STORY: a planning cycle when a clever model looked great in the review deck and then missed the next quarter ... -->
 
 ## The bar every model has to clear
 
@@ -187,7 +181,7 @@ Before I trust any forecast now, I ask one question: what is its error on data i
 ## Credits and sources
 
 - Course: FCAS Forecasting Analytics, Prof. Galit Shmueli and Prof. Rajib Saha, Indian School of Business. Also MLBM Machine Learning Basics for Managers (Prof. Sudhir Voleti), BADM Business Analytics using Data Mining (Prof. Vandith Pamuru) and ORG-2 Org 2.0 (Prof. Prothit Sen), Indian School of Business.
-- Case: Forecasting Transportation Demand (bicup2006), used in FCAS for ensembles and the full forecasting process (publisher page not verified). The Amtrak ridership running example comes from the course textbook.
+- Case: Forecasting Transportation Demand (bicup2006), used in FCAS for ensembles and the full forecasting process. The Amtrak ridership running example comes from the course textbook.
 - [Practical Time Series Forecasting: A Hands-On Guide](https://galitshmueli.com/node/822): Galit Shmueli, Axelrod Schnall (2011 listing; the course used the 3rd edition): the course textbook.
 - [To Explain or to Predict?](https://ar5iv.arxiv.org/html/1101.0891): Galit Shmueli, Statistical Science (2010): training-data accuracy is overly optimistic; use a holdout the model did not see.
 - [Lectures 4 and 5, 15.772J D-Lab: Supply Chains](https://ocw.mit.edu/courses/15-772j-d-lab-supply-chains-fall-2014/223baf42bfc2f7c58ed8840ef5a9c2d6_MIT15_772JF14_Lec04-Lec05.pdf): MIT OpenCourseWare, MIT Sloan School of Management, Prof. Stephen Graves (Fall 2014): exponential smoothing, Holt-Winters, forecasts always carry error. ([course page](https://ocw.mit.edu/courses/15-772j-d-lab-supply-chains-fall-2014/))

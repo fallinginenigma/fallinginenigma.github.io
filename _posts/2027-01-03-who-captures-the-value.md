@@ -4,23 +4,17 @@ title: "Who captures the value?"
 description: "An explorable on the value stick, the five forces and double marginalisation: creating value is one thing, capturing it is another."
 categories: [strategy]
 tags: [isb, interactive, strategy, value-stick, five-forces, pricing]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:29:00 +0530
 ---
 
 <link rel="stylesheet" href="/assets/posts/who-captures-the-value/who-captures-the-value.css">
-
-<!--
-Interactive draft. Chart code: /assets/posts/who-captures-the-value/who-captures-the-value.js
-Preview locally with:  bundle exec jekyll serve --drafts
-All numbers in the charts are invented and illustrative. None of them are case data.
--->
 
 *Based on Competitive Strategy (CSTR, "ComStrat") with Prof. Seung Hoon Lee and Prof. Sougata Ray, ISB, Term 2, PGP 2023-24, with ideas from Business-to-Business Marketing (BBMK, Prof. D.V.R. Seshadri, Term 6), Distribution Channels (DBCN, Prof. Ahmed Timoumi, Term 7), Market Competition and Antitrust Policy (MCAP, Prof. Nishant Ravi, Term 8) and Strategic Performance Management (SPMG, Prof. N.V. Ramanan, Term 7). Cases: Southwest Airlines: In a Different World (Harvard Business School, James L. Heskett and W. Earl Sasser, 2010; case 910-419 as referenced on the HBS teaching note page); Cola Wars Continue: Coke and Pepsi (Harvard Business School; 2010 edition is product 711462, edition used in class not confirmed).*
 
 A cutting chai at the tapri near my flat costs about ₹15. On a cold, rainy morning I would happily pay ₹40 for it. The tea leaves, milk and sugar cost the chaiwala maybe ₹6. So one small glass of chai creates a lot of value. But who gets it? Me, the chaiwala, or the milk supplier?
 
 That question sat under almost every strategy case I did at ISB. Creating value is one thing. Capturing it is another.
-
-<!-- YOUR STORY: a moment at P&G when a retailer or distributor negotiation showed you who really held the margin. -->
 
 ## The value stick
 

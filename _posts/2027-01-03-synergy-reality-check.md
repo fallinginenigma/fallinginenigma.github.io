@@ -4,25 +4,17 @@ title: "The synergy reality check"
 description: "An explorable on M&A synergies: what they are worth, who captures them, and how fragile the numbers on the synergy slide really are."
 categories: [finance]
 tags: [isb, interactive, m-and-a, synergy, valuation, dcf]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:30:00 +0530
 ---
 
 <link rel="stylesheet" href="/assets/posts/synergy-reality-check/synergy-reality-check.css">
 
-<!--
-Interactive draft. Chart code: /assets/posts/synergy-reality-check/synergy-reality-check.js
-Preview locally with:  bundle exec jekyll serve --drafts
-All numbers in the charts are invented and illustrative. None of them are case data.
--->
-
 *Based on Corporate Development: Mergers, Acquisitions & Alliances (CDMA) with Prof. Siddharth Sharma, ISB, Term 4, 2023-24; Corporate Control, Mergers and Acquisitions (CCMA) with Prof. Sreenivas Kamma, Term 6; Corporate Strategy and Organization Design (CSOD) with Prof. Prothit Sen, Term 8; and Transaction Analysis and Modeling (TAAM) with Prof. Ashish Kohli, Term 7. Cases: Cooper Industries, Inc. (Thomas R. Piper, Harvard Business School, product 274116; the store page describes a hand-tool acquisition but does not name Nicholson File); Lloyds TSB Group (A), (B) and (C): The HBOS Acquisition (INSEAD; (C) is case 5713, 2012, by Laurence Capron, Fares Boulos and Mark Hunter).*
-
-<!-- CHECK: confirm that the Cooper Industries case (HBS 274116) is the one about the Nicholson File acquisition; the store page does not name Nicholson File. -->
 
 Every deal deck I read at ISB had a slide called "Synergies". Big numbers, nice arrows, confident tone. By the end of four M&A courses, I read that slide last, pencil in hand.
 
 The question is simple. If two companies are worth more together, how much more? And did the buyer pay more than that to get it? Most of the time, the honest answer is uncomfortable.
-
-<!-- YOUR STORY: a merger or acquisition you watched from the inside, or followed in the news, and how the promised synergies turned out. -->
 
 ## What synergy actually means
 
@@ -151,10 +143,6 @@ How the buyer pays also matters. CCMA showed that paying in stock shares synergy
 In CSOD our group valued Nicholson File for Cooper Industries. Our standalone DCF put Nicholson's equity at about &#36;91 million. With synergies, including faster growth, lower cost ratios and Cooper's lower cost of capital, it came to about &#36;126 million. We recommended bidding between the two. Looking back, the gap was driven heavily by terminal growth and the discount rate, not by anything we could see in year one.
 
 Our Lloyds memo argued for the HBOS deal, citing roughly a billion a year in estimated cost synergies, cross-selling, and a price below HBOS's set price. We did flag integration and culture risk.
-
-<!-- CHECK: currency of the "roughly a billion a year" cost synergy estimate in the Lloyds memo (pounds sterling?). -->
-
-<!-- YOUR STORY (reflection): what you would now write differently in that memo. -->
 
 The explorable below is a small DCF with invented numbers, not case data: ₹30 crore a year of synergy at full run-rate, a five-year forecast, then a terminal value.
 

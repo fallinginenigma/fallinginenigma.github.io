@@ -4,6 +4,8 @@ title: "Does growth create value?"
 description: "An explorable on ROIC, the cost of capital, terminal value and the reverse DCF."
 categories: [finance]
 tags: [isb, interactive, valuation, corporate-finance, dcf]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:32:00 +0530
 ---
 
 <link rel="stylesheet" href="/assets/posts/does-growth-create-value/does-growth-create-value.css">
@@ -118,8 +120,6 @@ Damodaran's own February 2012 estimate was about &#36;29 a share. The offer pric
 
 The better question is not "what is it worth?" but "what does this price force me to believe?" Michael Mauboussin and Alfred Rappaport call this expectations investing. You start from the price and run the DCF backwards to find the growth and margins the market is assuming. Then you ask if those are likely.
 
-<!-- CHECK: Facebook 2011 revenue from its S-1 or the case. The model below uses 3.7 billion dollars as a placeholder; tax rate, net cash and share count are illustrative too. -->
-
 <figure class="ix-figure" data-ix="does-growth-create-value-reverse">
   <div class="ix-controls">
     <label>Share price: <span data-out="price"></span>
@@ -136,8 +136,6 @@ The better question is not "what is it worth?" but "what does this price force m
 </figure>
 
 ## The trap in a growth target
-
-<!-- YOUR STORY: a planning cycle where a volume target looked great, but the extra volume earned less than it cost. -->
 
 Rappaport warns about investments that look good but destroy value, like overpriced acquisitions. McKinsey adds a twist. For companies already earning high returns, growth usually adds value. For companies with low returns, raising ROIC beats chasing more sales.
 

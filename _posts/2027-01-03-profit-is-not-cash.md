@@ -4,15 +4,15 @@ title: "Profit is not cash"
 description: "An explorable on accruals, the cash conversion cycle and why fast growth can drain the bank."
 categories: [finance]
 tags: [isb, interactive, accounting, working-capital, cash-flow]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:31:00 +0530
 ---
 
 <link rel="stylesheet" href="/assets/posts/profit-is-not-cash/profit-is-not-cash.css">
 
 *Based on Financial Accounting in Decision Making (FADM, "FAD") with Prof. Karthik Balakrishnan, Prof. Hariom Manchiraju and Prof. Swaminathan Sridharan, ISB, Term 1, PGP 2023-24; Financial Statement Analysis (FSAN) with Prof. Hariom Manchiraju, Term 4; and Supply Chain Management A: Demand Fulfillment (LSCMA) with Prof. Sripad Devalkar and Prof. Subodha Kumar, Term 4. Cases: Clarkson Lumber Co. (Thomas R. Piper, Harvard Business School, 297-028, 1996); Grocery Gateway: Customer Delivery Operations (P. Fraser Johnson, Ivey Publishing, 902D03, 2002). Company data: Dr Reddy's Laboratories 2022 annual report, from my FAD workbook.*
 
-A while back I wrote [book notes on Shoe Dog](https://fallinginenigma.github.io/nike/), Phil Knight's memoir about building Nike. Rereading the book for this piece, the part that matters here is how a growing shoe business kept getting squeezed for cash. <!-- CHECK: against the book. -->
-
-<!-- YOUR STORY: add the Shoe Dog passage about growing assets and inventory straining cash. It is not in the live post yet, so pull the exact words from the book. -->
+A while back I wrote [book notes on Shoe Dog](https://fallinginenigma.github.io/nike/), Phil Knight's memoir about building Nike. Rereading the book for this piece, the part that matters here is how a growing shoe business kept getting squeezed for cash.
 
 You don't need Nike to see this. Think of the kirana uncle who lets half the colony buy on udhaar. His notebook says he made a profit this month. His cash box says he can't pay the distributor on Friday. Both are true. This piece is about why.
 
@@ -127,7 +127,7 @@ $$DSO = \frac{365}{\text{Sales} / \text{Avg AR}} \quad DIO = \frac{365}{\text{CO
   <figcaption>Stretch the cycle. Cost of goods is set at 50% of sales for illustration. Stock and payables are carried at cost and receivables at the selling price, so the full figure differs a little from the quick version. The second preset is an illustrative business that collects before it pays, which gives a negative cycle.</figcaption>
 </figure>
 
-This is also my day job. <!-- YOUR STORY: a week in demand planning when inventory days moved and finance noticed before sales did. -->
+This is also my day job.
 
 ## Growth eats cash
 

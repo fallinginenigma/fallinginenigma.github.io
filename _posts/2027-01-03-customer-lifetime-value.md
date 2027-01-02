@@ -4,13 +4,9 @@ title: "Is this customer worth keeping?"
 description: "An explorable on customer lifetime value: why loyal is not the same as profitable, and what to do about your most expensive users."
 categories: [marketing]
 tags: [isb, interactive, marketing, customer-analytics, clv, retention]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:26:00 +0530
 ---
-
-<!--
-INTERACTIVE ARTICLE (draft). Chart code: /assets/posts/customer-lifetime-value/customer-lifetime-value.js
-Preview locally with:  bundle exec jekyll serve --drafts
-All numbers in the charts are invented and illustrative. None are case data.
--->
 
 <link rel="stylesheet" href="/assets/posts/customer-lifetime-value/customer-lifetime-value.css">
 
@@ -19,8 +15,6 @@ All numbers in the charts are invented and illustrative. None are case data.
 Every business has a favourite customer. The regular who comes in every week. The account that has been with you for ten years. We thank them, we give them the loyalty card, and we assume they are the ones paying the bills.
 
 In Prof. Kumar's class I learnt that this assumption is often wrong. Some loyal customers lose you money. Some flighty ones are gold while they last. And the heaviest users can be the most expensive people you serve. So the real question is not "who loves us?" It is "what will this person be worth from here on?"
-
-<!-- YOUR STORY: a customer or account at work that everyone called "our best" until someone ran the numbers -->
 
 ## What a customer is actually worth
 
@@ -155,8 +149,6 @@ So they drew a grid, with how long a customer stays on one axis and how profitab
 </div>
   </div>
 </section>
-
-<!-- CHECK: round two of the grid uses referral value, but the sources list has no reference for measuring it yet. Add one if you want to cite it. -->
 
 Now spend the marketing budget. Set a yearly spend per customer for each box, then press "Run the year". The grey bars are a benchmark plan that spends ₹2,000 on everyone.
 

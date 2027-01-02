@@ -4,13 +4,9 @@ title: "Who really pays the tax?"
 description: "An explorable on tax incidence: the side that can walk away escapes the tax, and twice the tax does four times the damage."
 categories: [economics]
 tags: [isb, interactive, economics, public-finance, tax-incidence, deadweight-loss]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:25:00 +0530
 ---
-
-<!--
-INTERACTIVE ARTICLE (draft). Chart code: /assets/posts/who-pays-the-tax/who-pays-the-tax.js
-Preview locally with:  bundle exec jekyll serve --drafts
-All numbers in the charts are invented and illustrative.
--->
 
 <link rel="stylesheet" href="/assets/posts/who-pays-the-tax/who-pays-the-tax.css">
 
@@ -19,8 +15,6 @@ All numbers in the charts are invented and illustrative.
 Every GST bill in India shows the tax as a neat line at the bottom. The shop collects it. The shop files it. So the shop pays it, right?
 
 Not quite. The tax form tells you who sends the cheque, not who is poorer because of the tax. That depends on who can walk away more easily. This post lets you watch the burden move.
-
-<!-- YOUR STORY: a time a tax or price change hit something you buy every week, and whether the seller or you absorbed it ... -->
 
 ## Start with how much people flinch
 
@@ -33,8 +27,6 @@ $$
 \qquad\text{for } P = 200 - 10Q:\quad
 \varepsilon = -\frac{1}{10}\cdot\frac{P}{Q}
 $$
-
-<!-- NOTE: the planned "revenue hill" explorable is left out here, because the price elasticity draft (_drafts/price-elasticity-explorable.md) already covers it. Link to that post here once it is published. -->
 
 ## Surplus: the gains nobody writes down
 

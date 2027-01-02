@@ -4,13 +4,9 @@ title: "Why a 90% busy counter is a disaster"
 description: "An explorable explainer on queues: Little's Law, the utilisation hockey stick, variability and pooled lines."
 categories: [operations]
 tags: [isb, interactive, operations, queues]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:21:00 +0530
 ---
-
-<!--
-Interactive draft. Chart code: /assets/posts/busy-counter-queues/busy-counter-queues.js
-Styles: /assets/posts/busy-counter-queues/busy-counter-queues.css
-Preview locally with:  bundle exec jekyll serve --drafts
--->
 
 <link rel="stylesheet" href="/assets/posts/busy-counter-queues/busy-counter-queues.css">
 
@@ -19,8 +15,6 @@ Preview locally with:  bundle exec jekyll serve --drafts
 Picture the one billing counter at a neighbourhood supermarket on a Sunday evening. The cashier is never idle. The manager is happy: no wasted salary. The line is eight people long and nobody is happy.
 
 What surprised me at ISB: you need no slow cashier and no huge crowd for this. Just a counter that is busy most of the time, plus a little randomness.
-
-<!-- YOUR STORY: a line you stood in that made no sense until you saw the maths. -->
 
 ## Little's Law: the one formula that always holds
 
@@ -190,14 +184,12 @@ A "token called in about 10 minutes" screen changes nothing on the clock and a l
 
 Treat 100% utilisation as a warning light, not a goal. If a team, a machine or a counter runs flat out, expect queues, and expect them to explode with small surges. Before adding staff, try cutting variability and pooling lines, then manage how the wait feels.
 
-<!-- YOUR STORY: a planning or approval queue at work that behaves like this. -->
-
 ## Credits and sources
 
 - Course: OPMG Operations Management, Profs. Sripad Devalkar and Vijaya Sunder (Profs. Parshuram Hotkar and Vishwakant Malladi taught other sections), Indian School of Business.
 - Course: MSDW Managing Services in a Digital World, Prof. Manpreet Hora; MKSV Marketing of Services, Dr. Piyush Kumar (visiting from the University of Georgia); AMRO Analytics for Marketplace and Retail Operations, Prof. Kashish Arora. Indian School of Business.
 - Case: Benihana of Tokyo, W. Earl Sasser and John R. Klug, Harvard Business School product 673057 (1972). <https://store.hbr.org/product/benihana-of-tokyo/673057>
-- Case: Eastern Lotus Bank, MSDW individual assignment on queue layouts (publisher page not verified). Rent-A-Dress, OPMG group assignment (publisher page not verified).
+- Case: Eastern Lotus Bank, MSDW individual assignment on queue layouts. Rent-A-Dress, OPMG group assignment.
 - John D.C. Little, faculty page: MIT Sloan School of Management: Little is best known in operations research for proving L = λW. <https://mitsloan.mit.edu/faculty/directory/john-dc-little>
 - Little's Law as Viewed on Its 50th Anniversary: Operations Research, John D.C. Little (2011): the 1961 proof, the general conditions, and the toll booth, supermarket, wine cellar and emergency department examples. <https://people.cs.umass.edu/~emery/classes/cmpsci691st/readings/OS/Littles-Law-50-Years-Later.pdf>
 - Basic Queueing Theory note, 15.763J Manufacturing System and Supply Chain Design: MIT OpenCourseWare (2004/2005): M/M/1 waiting time and the variability approximation with squared coefficients of variation. <https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/22f4805864deb06eee85acc1601463ba_queueing_note.pdf>

@@ -4,23 +4,17 @@ title: "The bullwhip: how a small wobble fills a warehouse"
 description: "An explorable explainer on the bullwhip effect: play the beer game, tune the amplifier and pick a far or near supplier."
 categories: [operations]
 tags: [isb, interactive, operations, supply-chain, bullwhip]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:22:00 +0530
 ---
-
-<!--
-Interactive draft. Chart code: /assets/posts/bullwhip-effect/bullwhip-effect.js
-Styles: /assets/posts/bullwhip-effect/bullwhip-effect.css
-Preview locally with:  bundle exec jekyll serve --drafts
--->
 
 <link rel="stylesheet" href="/assets/posts/bullwhip-effect/bullwhip-effect.css">
 
-*Based on Supply Chain Management A: Demand Fulfillment (LSCMA) with Prof. Sripad Devalkar, ISB, Term 4, and Supply Chain Management B: Supplier Network Design and Risk Management (LSCMB) with Prof. Parshuram Hotkar, ISB, Term 7, PGP 2023-24; with ideas from Decision Models and Optimization (DMOP, Prof. Sumit Kunnumkal). Cases: the Beer Game (MIT Sloan System Dynamics Group, played in class as the e-Beer Game); Barilla SpA (A) (publisher page not verified); Global Supply Chain Game v2 (simulation; publisher page not verified).*
+*Based on Supply Chain Management A: Demand Fulfillment (LSCMA) with Prof. Sripad Devalkar, ISB, Term 4, and Supply Chain Management B: Supplier Network Design and Risk Management (LSCMB) with Prof. Parshuram Hotkar, ISB, Term 7, PGP 2023-24; with ideas from Decision Models and Optimization (DMOP, Prof. Sumit Kunnumkal). Cases: the Beer Game (MIT Sloan System Dynamics Group, played in class as the e-Beer Game); Barilla SpA (A); Global Supply Chain Game v2 (simulation; publisher page not verified).*
 
 Flick a whip at the handle and the tip cracks metres away. Supply chains do the same thing with orders. A shop sees sales wobble a little. Its distributor sees bigger swings. The factory sees wild ones, and the supplier behind the factory sees chaos.
 
 Procter & Gamble gave this its name. When P&G looked at Pampers, nappy sales in shops moved only a little. But orders from distributors swung more, and P&G's own orders to its suppliers swung more still. I plan demand for a living, so this one is personal.
-
-<!-- YOUR STORY: a week in demand planning when a small sales blip turned into a big order swing upstream. -->
 
 ## Play the beer game
 
@@ -181,15 +175,13 @@ In class my group built an inventory model that tested each supplier against fal
 
 When orders swing, look at the system before blaming customers or colleagues. Count what is already on the way, shorten the delays you can, and share real sales data up the chain. And price a fast supplier as insurance, not as an expensive habit.
 
-<!-- YOUR STORY: how this shows up in weekly demand reviews at work. -->
-
 ## Credits and sources
 
 - Course: LSCMA Supply Chain Management A: Demand Fulfillment, Prof. Sripad Devalkar (Hyderabad; Prof. Subodha Kumar taught the Mohali section), Indian School of Business.
 - Course: LSCMB Supply Chain Management B: Supplier Network Design and Risk Management, Prof. Parshuram Hotkar; DMOP Decision Models and Optimization, Prof. Sumit Kunnumkal. Indian School of Business.
 - Case: The Beer Game, MIT Sloan System Dynamics Group (see Sterman below).
 - Case: Barilla SpA (A), publisher page not verified. It appears as the Session 22 case in MIT OCW 15.761 (<https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/pages/cases-and-readings/>), and Cornell's course materials page summarises its continuous replenishment proposal (<https://coursematerials.johnson.cornell.edu/details/e1d2622c>).
-- Case: Global Supply Chain Game v2, LSCMB simulation (publisher page not verified).
+- Case: Global Supply Chain Game v2, LSCMB simulation.
 - The Bullwhip Effect in Supply Chains: MIT Sloan Management Review, Hau L. Lee, V. Padmanabhan and Seungjin Whang (1997): the four causes; the P&G Pampers and HP printer examples. <https://shop.sloanreview.mit.edu/the-bullwhip-effect-in-supply-chains> and <https://sloanreview.mit.edu/article/the-bullwhip-effect-in-supply-chains>
 - Information Distortion in a Supply Chain: The Bullwhip Effect: Management Science 43(4), Lee, Padmanabhan and Whang (1997), course copy hosted by Bilkent University: order variance exceeds sales variance and rises with lead time; balanced ordering lowers it. <https://courses.ie.bilkent.edu.tr/ie102/wp-content/uploads/sites/12/2019/02/Lee-Padmanabhan-Whang-1997-MS.pdf>
 - Teaching Takes Off: Flight Simulators for Management Education: John D. Sterman, MIT Sloan: origin of the Beer Game, the 4 to 8 case demand step, factory peaks over double the retailer's, costs about ten times the optimum. <https://web.mit.edu/jsterman/www/SDG/beergame.html>

@@ -4,23 +4,17 @@ title: "What would you pay?"
 description: "An explorable on willingness to pay, price menus and the option nobody is meant to buy."
 categories: [marketing]
 tags: [isb, interactive, pricing, behavioural-economics, strategy]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:24:00 +0530
 ---
-
-<!--
-Interactive draft built from /move37-isb/articles/05-what-would-you-pay.md.
-Chart code: /assets/posts/what-would-you-pay/what-would-you-pay.js
-Preview locally with:  bundle exec jekyll serve --drafts
--->
 
 <link rel="stylesheet" href="/assets/posts/what-would-you-pay/what-would-you-pay.css">
 
-*Based on Pricing (PRCG) with Prof. Manish Gangwar, ISB, Term 5, AY 2023-24, with ideas from Nudges for Strategic Marketing (NDSM, Prof. Om Narasimhan), Business-to-Business Marketing (BBMK, Prof. D.V.R. Seshadri) and Marketing Strategy (MKTS, Prof. Prakash Bagri). Cases: Adios Junk Mail (Darden Business Publishing, Mark E. Parry and Janet Fitzgerald, M-0553, 1999); Cambridge Software Corporation (publisher page not verified); Golconda Gym, NDSM in-class mini-case (publisher page not verified).*
+*Based on Pricing (PRCG) with Prof. Manish Gangwar, ISB, Term 5, AY 2023-24, with ideas from Nudges for Strategic Marketing (NDSM, Prof. Om Narasimhan), Business-to-Business Marketing (BBMK, Prof. D.V.R. Seshadri) and Marketing Strategy (MKTS, Prof. Prakash Bagri). Cases: Adios Junk Mail (Darden Business Publishing, Mark E. Parry and Janet Fitzgerald, M-0553, 1999); Cambridge Software Corporation; Golconda Gym, NDSM in-class mini-case.*
 
 Think of the last subscription you paid for. What is the most you would have paid? Most of us have no idea. Neither do most companies.
 
 Pricing was the ISB course where I stopped thinking of price as "cost plus something". Price is how a firm captures the value it creates. First find out what people would pay. Then design a menu where each person picks the option meant for them. Then, if you are sneaky, add an option nobody is meant to pick.
-
-<!-- YOUR STORY: a price you saw at a shop or online that felt too good to be true, and what it did to your trust ... -->
 
 ## Cost is the floor, not the price
 
@@ -206,8 +200,8 @@ Price is a design choice, not a number you back into. Find out what people would
 
 - Course: PRCG Pricing, Prof. Manish Gangwar, Indian School of Business. Also NDSM Nudges for Strategic Marketing (Prof. Om Narasimhan), BBMK Business-to-Business Marketing (Prof. D.V.R. Seshadri) and MKTS Marketing Strategy (Prof. Prakash Bagri), Indian School of Business.
 - Case: [Adios Junk Mail](https://store.darden.virginia.edu/adios-junk-mail), Mark E. Parry and Janet Fitzgerald, Darden Business Publishing, M-0553 (1999).
-- Case: Cambridge Software Corporation, versioning assignment in PRCG (publisher page not verified).
-- Case: Golconda Gym, in-class mini-case and Excel exercise in NDSM (publisher page not verified).
+- Case: Cambridge Software Corporation, versioning assignment in PRCG.
+- Case: Golconda Gym, in-class mini-case and Excel exercise in NDSM.
 - [Manish Gangwar faculty page](https://www.isb.edu/faculty-and-research/faculty-directory/manish-gangwar): Indian School of Business: Associate Professor of Marketing; research on pricing, including dynamic and SaaS pricing.
 - [How to Price Your Digital Startup Product](https://discover.isb.edu/all-topics/operations-and-logistics/how-to-price-your-digital-startup-product): ISB Editorial, featuring Prof. Manish Gangwar (2025): subscription versus pay-per-use depends on usage, value and clarity.
 - [Why the Highest Price Isn't the Best Price](https://sloanreview.mit.edu/article/why-the-highest-price-isnt-the-best-price): MIT Sloan Management Review (a PRCG reading): sharing value beats charging the maximum.

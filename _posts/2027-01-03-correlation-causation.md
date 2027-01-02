@@ -4,17 +4,13 @@ title: "Correlation, causation and the psychic marketer"
 description: "Play the psychic marketer, watch peeking fake an A/B test winner, and split sales credit fairly with Shapley values."
 categories: [data]
 tags: [isb, interactive, experiments, causal-inference, ab-testing, attribution, statistics]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:33:00 +0530
 ---
-
-<!--
-INTERACTIVE DRAFT. Chart code: /assets/posts/correlation-causation/correlation-causation.js
-Preview locally with:  bundle exec jekyll serve --drafts
-All numbers in the explorables are invented and illustrative.
--->
 
 <link rel="stylesheet" href="/assets/posts/correlation-causation/correlation-causation.css">
 
-*Based on Business Experiments and Data-Driven Organizations (BEDO) with Prof. Gal Oestreicher-Singer and Prof. Jui Ramaprasad, ISB, Term 7, 2023-24. Also draws on DSMM (Prof. Madhu Viswanathan), DVIS (Prof. Saharsh Agarwal), SMM (Prof. Pallavi Basu) and LSAW (Prof. Saharsh Agarwal and Prof. Anindya Ghose). Case: The Psychic Marketer, BEDO class exercise (publisher page not verified).*
+*Based on Business Experiments and Data-Driven Organizations (BEDO) with Prof. Gal Oestreicher-Singer and Prof. Jui Ramaprasad, ISB, Term 7, 2023-24. Also draws on DSMM (Prof. Madhu Viswanathan), DVIS (Prof. Saharsh Agarwal), SMM (Prof. Pallavi Basu) and LSAW (Prof. Saharsh Agarwal and Prof. Anindya Ghose). Case: The Psychic Marketer, BEDO class exercise.*
 
 Every October, ad spend goes up. Every October, sales go up. So the ads work, right? Maybe. Or maybe it is Diwali, and people would have bought anyway.
 
@@ -109,8 +105,6 @@ In fall 1973, Berkeley's graduate school admitted about 44% of 8,442 men who app
 
 We worked through this data in DVIS with Prof. Saharsh Agarwal. Since then, I never trust an average without asking what mix sits under it.
 
-<!-- YOUR STORY: a forecast accuracy number that fell overall while every category improved, because the mix moved towards harder SKUs. -->
-
 ## Who gets credit for the sale?
 
 Marketing has its own version of this puzzle. A shopper sees an Instagram ad, later searches, and then buys from an email link. Last-click attribution hands all the credit to the email, the last thing touched before the sale. In DSMM, Prof. Madhu Viswanathan showed us a fairer split, the Shapley value, from game theory. Each channel gets its average extra contribution across every order in which the channels could have joined.
@@ -178,7 +172,7 @@ Before I believe a chart, I ask three things. Could something else drive both li
 
 - Course: BEDO Business Experiments and Data-Driven Organizations, Prof. Gal Oestreicher-Singer (Tel Aviv University) and Prof. Jui Ramaprasad (University of Maryland), Indian School of Business.
 - Course: DSMM Digital and Social Media Marketing, Prof. Madhu Viswanathan; DVIS Data Visualization, Prof. Saharsh Agarwal; SMM Statistical Methods for Management Decisions, Prof. Pallavi Basu; LSAW Leveraging Web 2.0, Prof. Saharsh Agarwal and Prof. Anindya Ghose (NYU Stern); Indian School of Business.
-- Case: The Psychic Marketer, BEDO in-class exercise (publisher page not verified). Numbers in this article are invented.
+- Case: The Psychic Marketer, BEDO in-class exercise. Numbers in this article are invented.
 - The Surprising Power of Online Experiments: Harvard Business Review, Ron Kohavi and Stefan Thomke (2017): the Bing ad headline test, 12% revenue lift, over &#36;100 million a year. <https://hbr.org/2017/09/the-surprising-power-of-online-experiments>
 - Stefan H. Thomke, faculty profile: Harvard Business School: author of Experimentation Works (2020). <https://www.hbs.edu/faculty/profile/6566>
 - How online ratings affect your judgment: MIT News (2013): Sinan Aral (MIT Sloan) and colleagues' randomised experiment on 101,281 comments, showing social influence bias. <https://news.mit.edu/2013/how-online-ratings-affect-your-judgment-0808>

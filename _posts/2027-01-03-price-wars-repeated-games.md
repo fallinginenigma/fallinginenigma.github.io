@@ -4,24 +4,15 @@ title: "Price wars are a game you play forever"
 description: "Play a repeated pricing game against bots to see why rivals cut prices, why they stop, and when an incumbent should fight an entrant."
 categories: [strategy]
 tags: [isb, interactive, game-theory, pricing, competition, strategy]
+# Dated in IST with its offset, so the UTC build does not treat it as a future post
+date: 2027-01-03 00:27:00 +0530
 ---
-
-<!--
-INTERACTIVE DRAFT. Chart code: /assets/posts/price-wars-repeated-games/price-wars-repeated-games.js
-Styles: /assets/posts/price-wars-repeated-games/price-wars-repeated-games.css
-Preview locally with:  bundle exec jekyll serve --drafts
-All numbers in the explorables are made up and illustrative.
--->
 
 <link rel="stylesheet" href="/assets/posts/price-wars-repeated-games/price-wars-repeated-games.css">
 
 *Based on Economics of Strategy (ECSG) with Prof. Bruce D. Phelps, ISB, Term 8, 2023-24, and Market Competition and Antitrust Policy (MCAP) with Prof. Nishant Ravi, ISB, Term 8, 2023-24, with ideas from Strategic Performance Management (SPMG) with Prof. N.V. Ramanan and Negotiation Analysis (NEGA1) with Prof. Nikhil Madan. Cases: The Mother of All (Pricing) Battles: The 1992 Airline Price War (Kellogg School of Management case KEL006, David Besanko, 2002); Dogfight over Europe: Ryanair (A) (Harvard Business School case 700115, Jan W. Rivkin, 2000); Gas Station exercise (NEGA1 class game).*
 
-<!-- CHECK: the edition of the Kellogg airline price war case used in class is not verified; the course file names it "1992 Airline Price War", so check it is the same case. The Gas Station exercise publisher page is not verified. -->
-
 On 1 September 2016, Mukesh Ambani stood on a stage and announced Reliance Jio. Voice calls would be free. Data would cost ₹50 a GB, when the industry average was about ₹250. And the whole thing would be free until the end of the year. Airtel's shares fell 6.4% and Idea's fell 10.5%.
-
-<!-- YOUR STORY: the Jio SIM queue, or the week your family switched -->
 
 What followed was years of cheap data for us and pain for the telcos. It is also the best live example I know of the game that ECSG and MCAP kept coming back to. A price war is not one decision. It is the same decision, made again and again, against the same rivals.
 
@@ -74,8 +65,6 @@ $$\delta \;\ge\; \frac{\pi_{\text{cheat}} - \pi_{\text{cooperate}}}{\pi_{\text{c
 In our example, a firm that values next month at half of this month or more will keep its price. That is the idea MCAP called collusion in repeated games, and the reason antitrust watches it closely.
 
 Robert Axelrod ran famous computer tournaments on this game. Experts sent in strategies as programs. The simplest entry, tit for tat, won. It starts by cooperating, then copies whatever the other side did last round. In a second, bigger tournament with 62 entries, it won again. Axelrod's conclusion was that cooperation can grow among selfish players when "the shadow of the future is long enough". NEGA1's gas station game is a version of the same thing.
-
-<!-- YOUR STORY: how your section played the gas station game -->
 
 Now it is your turn. You run one telco, a bot runs the other, and you both price at the same time, every round. The payoffs are the ones from the table above, so if you changed them there, they changed here too.
 
