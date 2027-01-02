@@ -141,3 +141,47 @@
 @media (prefers-reduced-motion: reduce) {
   .ix-step { transition: none; }
 }
+
+/* Buttons under a chart (play, reset, presets) */
+.ix-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.ix-button {
+  font: inherit;
+  font-size: 0.8em;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--ix-accent);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-color, #3a343a);
+  cursor: pointer;
+}
+
+.ix-button:hover,
+.ix-button:focus-visible { box-shadow: inset 0 0 0 1px var(--ix-accent); outline: none; }
+.ix-button:active { transform: translateY(1px); }
+.ix-button--quiet { border-color: var(--ix-grid); color: var(--ix-muted); }
+
+/* A small results table inside a figure */
+.ix-table {
+  width: 100%;
+  margin-top: 0.75rem;
+  font-size: 0.8em;
+  font-variant-numeric: tabular-nums;
+  border-collapse: collapse;
+}
+
+.ix-table th,
+.ix-table td { padding: 0.25rem 0.5rem; border-bottom: 1px solid var(--ix-grid); text-align: right; }
+.ix-table th:first-child,
+.ix-table td:first-child { text-align: left; }
+.ix-table tr.is-current td { font-weight: 700; }
+
+/* Colour keys written into the text (borders, because dark mode overrides backgrounds) */
+.ix-key { display: inline-block; width: 0; height: 0; border: 0.4em solid var(--ix-muted); border-radius: 2px; vertical-align: -0.05em; }
+.ix-key--accent { border-color: var(--ix-accent); }
+.ix-key--accent-2 { border-color: var(--ix-accent-2); }
