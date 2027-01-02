@@ -1,0 +1,39 @@
+{%- comment -%}
+Turns [[wikilinks]] in a note into links.
+[[file-name]] and [[Note title]] both work, the way Obsidian writes them, and the link shows the note's title.
+(Avoid the [[file-name|label]] form outside code: Markdown reads the | as a table.)
+A link to a note that doesn't exist yet shows as grey text, so you can plant it later.
+Usage: {% include wikilinks.html content=content %}
+{%- endcomment -%}
+{%- assign wl_parts = include.content | split: "[[" -%}
+{%- capture wl_out -%}
+{{- wl_parts[0] -}}
+{%- for wl_part in wl_parts offset: 1 -%}
+  {%- if wl_part contains "]]" -%}
+    {%- assign wl_inner = wl_part | split: "]]" | first -%}
+    {%- assign wl_rest = wl_part | remove_first: wl_inner | remove_first: "]]" -%}
+    {%- assign wl_target = wl_inner | split: "|" | first | strip -%}
+    {%- assign wl_label = wl_inner | split: "|" | last | strip -%}
+    {%- assign wl_target_lc = wl_target | downcase -%}
+    {%- assign wl_found = nil -%}
+    {%- for wl_note in site.notes -%}
+      {%- assign wl_fname = wl_note.path | split: "/" | last | replace: ".markdown", "" | replace: ".md", "" | downcase -%}
+      {%- assign wl_title = wl_note.title | downcase -%}
+      {%- if wl_fname == wl_target_lc or wl_title == wl_target_lc -%}
+        {%- assign wl_found = wl_note -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if wl_found -%}
+      {%- if wl_inner contains "|" -%}{%- assign wl_text = wl_label -%}{%- else -%}{%- assign wl_text = wl_found.title -%}{%- endif -%}
+      <a class="internal-link" href="{{ wl_found.url | relative_url }}">{{ wl_text }}</a>
+    {%- else -%}
+      <span class="missing-link" title="Not written yet">{{ wl_label }}</span>
+    {%- endif -%}
+    {{- wl_rest -}}
+  {%- else -%}
+    [[{{ wl_part }}
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+{{- wl_out -}}

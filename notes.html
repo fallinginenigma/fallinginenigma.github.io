@@ -1,0 +1,48 @@
+---
+layout: default
+title: Garden
+permalink: /notes/
+---
+
+<header class="top_bar">
+    <span class="top_inner">
+            <div class="logo">
+                <a href="/" class="logo__text">Garden</a>
+                <span class="logo__cursor" style=" "></span>
+            </div>
+    </span>
+</header>
+
+<section class="post-index index garden-index">
+
+    <p class="garden-intro">
+        Notes I'm still thinking through. Some are a line long, some are nearly posts.
+        They grow as I tend them: <span class="note-stage note-stage--seedling">seedling</span>
+        <span class="note-stage note-stage--budding">budding</span>
+        <span class="note-stage note-stage--evergreen">evergreen</span>.
+        Finished pieces go to <a href="/home">Move 37</a>.
+    </p>
+
+    {% if site.notes.size > 1 %}
+    {% include notes_graph.html %}
+    {% endif %}
+
+    {% assign stages = "evergreen,budding,seedling" | split: "," %}
+    {% for stage in stages %}
+        {% assign stage_notes = site.notes | where: "stage", stage | sort: "tended" | reverse %}
+        {% if stage_notes.size > 0 %}
+        <h2 class="post-list-header">{{ stage }}</h2>
+        <ul class="post-list-content">
+            {% for note in stage_notes %}
+            <li class="post-link">
+                <a class="post-link-url internal-link" href="{{ note.url | relative_url }}">{{ note.title }}</a>
+                <p class="post-link-date">{% if note.tended %}{{ note.tended | date: "%b %-d, %Y" }}{% elsif note.planted %}{{ note.planted | date: "%b %-d, %Y" }}{% endif %}</p>
+            </li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+    {% endfor %}
+
+</section>
+
+{% include footer.html %}

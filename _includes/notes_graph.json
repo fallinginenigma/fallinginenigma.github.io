@@ -1,0 +1,23 @@
+{%- comment -%} Graph of every note and the links between them, drawn by notes_graph.html {%- endcomment -%}
+{%- assign ng_edges = "" | split: "" -%}
+{
+  "nodes": [
+    {%- for n in site.notes -%}
+    { "id": {{ n.url | jsonify }}, "path": {{ n.url | relative_url | jsonify }}, "label": {{ n.title | jsonify }} }{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}
+  ],
+  "edges": [
+    {%- assign ng_first = true -%}
+    {%- for a in site.notes -%}
+      {%- for b in site.notes -%}
+        {%- if a.url == b.url -%}{%- continue -%}{%- endif -%}
+        {%- include links_to.html from=a to=b -%}
+        {%- if links_to -%}
+          {%- unless ng_first -%},{%- endunless -%}
+          { "source": {{ a.url | jsonify }}, "target": {{ b.url | jsonify }} }
+          {%- assign ng_first = false -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endfor -%}
+  ]
+}

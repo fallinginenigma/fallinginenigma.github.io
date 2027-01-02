@@ -42,6 +42,13 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
+# The notes garden: short, linked, unfinished notes that grow over time.
+# Each note is a Markdown file in _notes/. Link notes with [[File name]] or [[Note title]].
+collections:
+  notes:
+    output: true
+    permalink: /notes/:slug/
+
 # front matter defaults https://jekyllrb.com/docs/configuration/front-matter-defaults/
 defaults:
   - scope:
@@ -49,6 +56,12 @@ defaults:
       type: "posts" # pages, posts, drafts are valid
     values:
       layout: "post"
+  - scope:
+      path: ""
+      type: "notes"
+    values:
+      layout: "note"
+      stage: "seedling"
 
 
 # Exclude from processing.
