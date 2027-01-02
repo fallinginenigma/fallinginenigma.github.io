@@ -1,1 +1,67 @@
 // Hook to override any styles
+
+/* Notes garden
+=============================== */
+
+.note-meta {
+    font-family: $fixed-width-font-family;
+    font-size: $font-size-small;
+    color: var(--text-color-secondary, #777) !important;
+}
+
+.note-stage {
+    display: inline-block;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    padding: 0 0.6em;
+    margin-right: 0.4em;
+    font-family: $fixed-width-font-family;
+    font-size: $font-size-small * .89;
+    text-transform: lowercase;
+    vertical-align: middle;
+}
+
+.note-stage--seedling { color: #5f9a2f !important; }
+.note-stage--budding { color: #c7821c !important; }
+.note-stage--evergreen { color: #1f9e72 !important; }
+
+a.internal-link {
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 3px;
+}
+
+.missing-link {
+    color: var(--text-color-secondary, #999) !important;
+    border-bottom: 1px dashed currentColor;
+    cursor: help;
+}
+
+.backlinks {
+    margin-top: 3em;
+    padding: 1em 1.25em;
+    border-radius: 6px;
+    background: rgba(43, 188, 138, 0.08);
+
+    h4 {
+        margin-top: 0;
+        font-family: $fixed-width-font-family;
+    }
+
+    ul { margin-bottom: 0; }
+}
+
+.backlinks-empty {
+    margin: 0;
+    color: var(--text-color-secondary, #777) !important;
+}
+
+.garden-intro {
+    max-width: 40em;
+    margin-bottom: 1.5em;
+}
+
+#graph-wrapper {
+    margin-bottom: 2em;
+    overflow: hidden;
+}

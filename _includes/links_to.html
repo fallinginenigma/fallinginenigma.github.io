@@ -1,0 +1,17 @@
+{%- comment -%}
+Sets links_to = true when include.from (a note or post) links to include.to (a note),
+by [[file name]], [[title]] or a plain link to its address.
+{%- endcomment -%}
+{%- assign links_to = false -%}
+{%- assign lt_fname = include.to.path | split: "/" | last | replace: ".markdown", "" | replace: ".md", "" | downcase -%}
+{%- assign lt_title = include.to.title | downcase -%}
+{%- assign lt_body = include.from.content | downcase -%}
+{%- capture lt_a -%}[[{{ lt_fname }}]]{%- endcapture -%}
+{%- capture lt_b -%}[[{{ lt_fname }}|{%- endcapture -%}
+{%- capture lt_c -%}[[{{ lt_title }}]]{%- endcapture -%}
+{%- capture lt_d -%}[[{{ lt_title }}|{%- endcapture -%}
+{%- capture lt_e -%}href="{{ include.to.url | relative_url }}"{%- endcapture -%}
+{%- capture lt_f -%}]({{ include.to.url | relative_url }}){%- endcapture -%}
+{%- if lt_body contains lt_a or lt_body contains lt_b or lt_body contains lt_c or lt_body contains lt_d or lt_body contains lt_e or lt_body contains lt_f -%}
+  {%- assign links_to = true -%}
+{%- endif -%}
