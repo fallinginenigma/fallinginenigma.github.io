@@ -1,17 +1,17 @@
 ---
 layout: interactive
 title: "How many parkas should you make?"
+# Dated in IST with its offset, so the UTC build doesn't treat it as a future post
+date: 2027-01-03 00:20:00 +0530
 categories: [operations]
 tags: [operations, supply-chain, isb, interactive]
 description: "An explorable explainer on the newsvendor problem: ordering once, before you know what will sell."
 ---
 
 <!--
-DRAFT. Interactive article 1 of the ISB series (newsvendor).
+Interactive article 1 of the ISB series (newsvendor).
 Chart code: /assets/posts/newsvendor/newsvendor.js and newsvendor.css.
 All numbers are invented for the article. No case data.
-Preview locally with:  bundle exec jekyll serve --drafts
-To publish, move this file to _posts/ with a date in its name, e.g. _posts/2027-01-03-newsvendor-parkas.md
 -->
 
 <link rel="stylesheet" href="/assets/posts/newsvendor/newsvendor.css">
